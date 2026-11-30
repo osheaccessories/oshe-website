@@ -84,6 +84,27 @@
 
 
   <url>
+    <loc>https://osheaccessories.com/samples/hardware/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://osheaccessories.com/samples/hardware/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://osheaccessories.com/zh/samples/hardware/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://osheaccessories.com/samples/hardware/"/>
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://osheaccessories.com/samples/zipper/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://osheaccessories.com/samples/zipper/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://osheaccessories.com/zh/samples/zipper/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://osheaccessories.com/samples/zipper/"/>
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://osheaccessories.com/samples/utensil/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://osheaccessories.com/samples/utensil/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://osheaccessories.com/zh/samples/utensil/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://osheaccessories.com/samples/utensil/"/>
+    <changefreq>monthly</changefreq><priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://osheaccessories.com/samples/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://osheaccessories.com/samples/"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://osheaccessories.com/zh/samples/"/>
