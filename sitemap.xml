@@ -321,32 +321,4 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://osheaccessories.com/contact/"/>
     <changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
-  <url>
-    <loc>https://osheaccessories.com/about/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://osheaccessories.com/about/"/>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://osheaccessories.com/zh/about/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://osheaccessories.com/about/"/>
-    <changefreq>monthly</changefreq><priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://osheaccessories.com/zh/about/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://osheaccessories.com/about/"/>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://osheaccessories.com/zh/about/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://osheaccessories.com/about/"/>
-    <changefreq>monthly</changefreq><priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://osheaccessories.com/certifications/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://osheaccessories.com/certifications/"/>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://osheaccessories.com/zh/certifications/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://osheaccessories.com/certifications/"/>
-    <changefreq>monthly</changefreq><priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://osheaccessories.com/zh/certifications/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://osheaccessories.com/certifications/"/>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://osheaccessories.com/zh/certifications/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://osheaccessories.com/certifications/"/>
-    <changefreq>monthly</changefreq><priority>0.8</priority>
-  </url>
 </urlset>
