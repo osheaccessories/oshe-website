@@ -63,7 +63,7 @@ a.fp-num:hover{color:#ce2d28;}
         <a href="/zh/samples/zipper/">不锈钢拉链</a>
         <a href="/zh/samples/utensil/">不锈钢器具</a>
       </div></div>
-      <a href="/zh/factory/">关于我们</a>
+      <a href="/zh/about/">关于我们</a>
       <a href="/zh/blog/">行业笔记</a>
       <a href="#contact">联系我们</a>
     </nav>
@@ -120,7 +120,7 @@ a.fp-num:hover{color:#ce2d28;}
         <h4>公司</h4>
         <ul>
           <li><a href="/zh/samples/">样品展示</a></li>
-          <li><a href="/zh/factory/">关于我们</a></li>
+          <li><a href="/zh/about/">关于我们</a></li>
           <li><a href="/zh/blog/">行业笔记</a></li>
           <li><a href="/zh/#contact">联系我们</a></li>
         </ul>
@@ -175,5 +175,71 @@ a.fp-num:hover{color:#ce2d28;}
 })();
 </script>
 
+<div class="pmodal" id="pmodal">
+  <div class="pm-box">
+    <button class="pm-close" type="button" aria-label="Close">×</button>
+    <div class="pm-head"><b id="pmName"></b><span id="pmCat"></span><span class="pm-count" id="pmCount"></span></div>
+    <div class="pm-stage">
+      <button class="pm-arrow pm-prev" type="button" aria-label="Previous">‹</button>
+      <img id="pmImg" alt="">
+      <button class="pm-arrow pm-next" type="button" aria-label="Next">›</button>
+    </div>
+    <div class="pm-thumbs" id="pmThumbs"></div>
+  </div>
+</div>
+<script>
+(function(){
+  var DATA=[{"name": "多功能勺子", "cat": "餐厨用具", "imgs": [["/images/samples/spoon/main.jpg?v=1796042125-26037", "Studio photo"], ["/images/samples/spoon/main-2.jpg?v=1796042125-26049", "Studio photo"], ["/images/samples/spoon/detail-1.jpg?v=1796042125-47920", "Detail photo"], ["/images/samples/spoon/detail-2.jpg?v=1796042125-27928", "Detail photo"], ["/images/samples/spoon/detail-3.jpg?v=1796042125-38158", "Detail photo"]]}, {"name": "环形柄勺子", "cat": "餐厨用具", "imgs": [["/images/samples/ring-spoon/main.jpg?v=1796042125-38834", "Studio photo"], ["/images/samples/ring-spoon/main-2.jpg?v=1796042125-41931", "Studio photo"], ["/images/samples/ring-spoon/detail-1.jpg?v=1796042125-73724", "Detail photo"], ["/images/samples/ring-spoon/detail-2.jpg?v=1796042125-67141", "Detail photo"], ["/images/samples/ring-spoon/detail-3.jpg?v=1796042125-77181", "Detail photo"], ["/images/samples/ring-spoon/detail-4.jpg?v=1796042125-59849", "Detail photo"], ["/images/samples/ring-spoon/detail-5.jpg?v=1796042125-61829", "Detail photo"], ["/images/samples/ring-spoon/detail-6.jpg?v=1796042125-38371", "Detail photo"]]}, {"name": "餐刀", "cat": "餐厨用具", "imgs": [["/images/samples/knife/main.jpg?v=1796042125-24830", "Studio photo"], ["/images/samples/knife/detail-1.jpg?v=1796042125-90553", "Detail photo"], ["/images/samples/knife/detail-2.jpg?v=1796042125-49836", "Detail photo"], ["/images/samples/knife/detail-5.jpg?v=1796042125-43920", "Detail photo"]]}, {"name": "餐具四件套", "cat": "餐厨用具", "imgs": [["/images/samples/cutlery-set/main.jpg?v=1796042125-33636", "Studio photo"], ["/images/samples/cutlery-set/main-2.jpg?v=1796042125-41781", "Studio photo"], ["/images/samples/cutlery-set/detail-1.jpg?v=1796042125-52619", "Detail photo"], ["/images/samples/cutlery-set/detail-2.jpg?v=1796042125-54564", "Detail photo"], ["/images/samples/cutlery-set/detail-3.jpg?v=1796042125-43865", "Detail photo"], ["/images/samples/cutlery-set/detail-4.jpg?v=1796042125-65814", "Detail photo"], ["/images/samples/cutlery-set/detail-6.jpg?v=1796042125-38371", "Detail photo"]]}, {"name": "胡桃钳", "cat": "餐厨用具", "imgs": [["/images/samples/nutcracker/main.jpg?v=1796042125-21635", "Studio photo"], ["/images/samples/nutcracker/main-2.jpg?v=1796042125-38289", "Studio photo"], ["/images/samples/nutcracker/detail-1.jpg?v=1796042125-49581", "Detail photo"], ["/images/samples/nutcracker/detail-2.jpg?v=1796042125-76429", "Detail photo"], ["/images/samples/nutcracker/detail-3.jpg?v=1796042125-49738", "Detail photo"]]}, {"name": "红酒开瓶器", "cat": "餐厨用具", "imgs": [["/images/samples/corkscrew/main.jpg?v=1796042125-32979", "Studio photo"], ["/images/samples/corkscrew/main-2.jpg?v=1796042125-36942", "Studio photo"], ["/images/samples/corkscrew/detail-1.jpg?v=1796042125-66190", "Detail photo"], ["/images/samples/corkscrew/detail-2.jpg?v=1796042125-75210", "Detail photo"], ["/images/samples/corkscrew/detail-3.jpg?v=1796042125-112047", "Detail photo"], ["/images/samples/corkscrew/detail-4.jpg?v=1796042125-99530", "Detail photo"]]}, {"name": "碗", "cat": "餐厨用具", "imgs": [["/images/samples/bowl/main.jpg?v=1796042125-39059", "Studio photo"], ["/images/samples/bowl/main-2.jpg?v=1796042125-70121", "Studio photo"], ["/images/samples/bowl/detail-1.jpg?v=1796042125-83115", "Detail photo"], ["/images/samples/bowl/detail-2.jpg?v=1796042125-106980", "Detail photo"], ["/images/samples/bowl/detail-3.jpg?v=1796042125-129469", "Detail photo"]]}, {"name": "高脚果盘", "cat": "餐厨用具", "imgs": [["/images/samples/fruit-bowl/main.jpg?v=1796042125-38333", "Studio photo"], ["/images/samples/fruit-bowl/main-2.jpg?v=1796042125-34771", "Studio photo"], ["/images/samples/fruit-bowl/detail-1.jpg?v=1796042125-78982", "Detail photo"], ["/images/samples/fruit-bowl/detail-2.jpg?v=1796042125-107234", "Detail photo"]]}, {"name": "储物罐", "cat": "储物水具", "imgs": [["/images/samples/canister/main.jpg?v=1796042125-40954", "Studio photo"], ["/images/samples/canister/main-2.jpg?v=1796042125-35650", "Studio photo"], ["/images/samples/canister/detail-1.jpg?v=1796042125-48268", "Detail photo"], ["/images/samples/canister/detail-2.jpg?v=1796042125-51983", "Detail photo"]]}, {"name": "储物罐（蓝）", "cat": "储物水具", "imgs": [["/images/samples/canister-blue/main.jpg?v=1796042125-28336", "Studio photo"], ["/images/samples/canister-blue/main-2.jpg?v=1796042125-35642", "Studio photo"], ["/images/samples/canister-blue/detail-1.jpg?v=1796042125-32391", "Detail photo"], ["/images/samples/canister-blue/detail-2.jpg?v=1796042125-68944", "Detail photo"]]}, {"name": "水壶", "cat": "储物水具", "imgs": [["/images/samples/kettle/main.jpg?v=1796042125-39159", "Studio photo"], ["/images/samples/kettle/main-2.jpg?v=1796042125-28803", "Studio photo"], ["/images/samples/kettle/main-3.jpg?v=1796042125-32668", "Studio photo"], ["/images/samples/kettle/detail-2.jpg?v=1796042125-44030", "Detail photo"], ["/images/samples/kettle/detail-3.jpg?v=1796042125-49253", "Detail photo"], ["/images/samples/kettle/detail-4.jpg?v=1796042125-37791", "Detail photo"]]}, {"name": "摆件", "cat": "家居摆件", "imgs": [["/images/samples/ornament/main.jpg?v=1796042125-22255", "Studio photo"], ["/images/samples/ornament/main-2.jpg?v=1796042125-27616", "Studio photo"], ["/images/samples/ornament/detail-1.jpg?v=1796042125-23859", "Detail photo"], ["/images/samples/ornament/detail-6.jpg?v=1796042125-47868", "Detail photo"]]}, {"name": "摆件花", "cat": "家居摆件", "imgs": [["/images/samples/ornament-flower/main.jpg?v=1796042125-28725", "Studio photo"], ["/images/samples/ornament-flower/main-2.jpg?v=1796042125-27208", "Studio photo"], ["/images/samples/ornament-flower/detail-1.jpg?v=1796042125-42854", "Detail photo"], ["/images/samples/ornament-flower/detail-2.jpg?v=1796042125-43265", "Detail photo"], ["/images/samples/ornament-flower/detail-3.jpg?v=1796042125-86437", "Detail photo"]]}, {"name": "烛台", "cat": "家居摆件", "imgs": [["/images/samples/candleholder/main.jpg?v=1796042125-29887", "Studio photo"], ["/images/samples/candleholder/detail-1.jpg?v=1796042125-67692", "Detail photo"], ["/images/samples/candleholder/detail-2.jpg?v=1796042125-52875", "Detail photo"]]}, {"name": "小烛台", "cat": "家居摆件", "imgs": [["/images/samples/candleholder-sm/main.jpg?v=1796042125-21122", "Studio photo"], ["/images/samples/candleholder-sm/main-2.jpg?v=1796042125-31238", "Studio photo"], ["/images/samples/candleholder-sm/main-3.jpg?v=1796042125-21732", "Studio photo"], ["/images/samples/candleholder-sm/detail-1.jpg?v=1796042125-62792", "Detail photo"], ["/images/samples/candleholder-sm/detail-2.jpg?v=1796042125-38504", "Detail photo"], ["/images/samples/candleholder-sm/detail-3.jpg?v=1796042125-45974", "Detail photo"], ["/images/samples/candleholder-sm/detail-4.jpg?v=1796042125-58907", "Detail photo"], ["/images/samples/candleholder-sm/detail-5.jpg?v=1796042125-34261", "Detail photo"]]}, {"name": "花瓶", "cat": "家居摆件", "imgs": [["/images/samples/vase/main.jpg?v=1796042125-37786", "Studio photo"], ["/images/samples/vase/detail-1.jpg?v=1796042125-46746", "Detail photo"], ["/images/samples/vase/detail-2.jpg?v=1796042125-46672", "Detail photo"]]}, {"name": "麋鹿", "cat": "家居摆件", "imgs": [["/images/samples/reindeer/main.jpg?v=1796042125-41219", "Studio photo"], ["/images/samples/reindeer/detail-1.jpg?v=1796042125-92274", "Detail photo"], ["/images/samples/reindeer/detail-2.jpg?v=1796042125-112812", "Detail photo"]]}, {"name": "配件", "cat": "家居摆件", "imgs": [["/images/samples/branch/main.jpg?v=1796042125-22587", "Studio photo"], ["/images/samples/branch/main-2.jpg?v=1796042125-27746", "Studio photo"], ["/images/samples/branch/detail-1.jpg?v=1796042125-57303", "Detail photo"], ["/images/samples/branch/detail-2.jpg?v=1796042125-27919", "Detail photo"]]}, {"name": "配件底座", "cat": "家居摆件", "imgs": [["/images/samples/leaf-ornament/main.jpg?v=1796042125-35013", "Studio photo"], ["/images/samples/leaf-ornament/detail-1.jpg?v=1796042125-53782", "Detail photo"], ["/images/samples/leaf-ornament/detail-2.jpg?v=1796042125-95661", "Detail photo"]]}, {"name": "配件圆饼", "cat": "家居摆件", "imgs": [["/images/samples/round-tray/main.jpg?v=1796042125-37139", "Studio photo"], ["/images/samples/round-tray/detail-1.jpg?v=1796042125-40310", "Detail photo"]]}, {"name": "杯子", "cat": "储物水具", "imgs": [["/images/samples/cup/main.jpg?v=1796042125-29352", "Studio photo"], ["/images/samples/cup/detail-2.jpg?v=1796042125-70768", "Detail photo"], ["/images/samples/cup/detail-3.jpg?v=1796042125-65184", "Detail photo"], ["/images/samples/cup/detail-4.jpg?v=1796042125-48334", "Detail photo"], ["/images/samples/cup/detail-5.jpg?v=1796042125-35812", "Detail photo"]]}, {"name": "茶罐", "cat": "储物水具", "imgs": [["/images/samples/tea-canister/main.jpg?v=1796042125-47000", "Studio photo"], ["/images/samples/tea-canister/detail-1.jpg?v=1796042125-38237", "Detail photo"]]}, {"name": "茶壶", "cat": "储物水具", "imgs": [["/images/samples/teapot/main.jpg?v=1796042125-53661", "Studio photo"], ["/images/samples/teapot/main-2.jpg?v=1796042125-37465", "Studio photo"], ["/images/samples/teapot/detail-1.jpg?v=1796042125-61763", "Detail photo"], ["/images/samples/teapot/detail-2.jpg?v=1796042125-57996", "Detail photo"]]}, {"name": "底座", "cat": "家居摆件", "imgs": [["/images/samples/lamp-base/main.jpg?v=1796042125-29642", "Studio photo"], ["/images/samples/lamp-base/main-2.jpg?v=1796042125-35026", "Studio photo"]]}, {"name": "合页", "cat": "家居摆件", "imgs": [["/images/samples/hinge/main.jpg?v=1796042125-26578", "Studio photo"], ["/images/samples/hinge/detail-5.jpg?v=1796042125-92942", "Detail photo"], ["/images/samples/hinge/detail-6.jpg?v=1796042125-81917", "Detail photo"], ["/images/samples/hinge/detail-7.jpg?v=1796042125-104142", "Detail photo"], ["/images/samples/hinge/detail-8.jpg?v=1796042125-92824", "Detail photo"]]}, {"name": "合页套装", "cat": "家居摆件", "imgs": [["/images/samples/hinge%20set/main.jpg?v=1796042125-59359", "Studio photo"], ["/images/samples/hinge%20set/main-2.jpg?v=1796042125-63499", "Studio photo"], ["/images/samples/hinge%20set/detail-1.jpg?v=1796042125-83693", "Detail photo"], ["/images/samples/hinge%20set/detail-2.jpg?v=1796042125-89665", "Detail photo"], ["/images/samples/hinge%20set/detail-3.jpg?v=1796042125-73672", "Detail photo"], ["/images/samples/hinge%20set/detail-4.jpg?v=1796042125-126220", "Detail photo"]]}, {"name": "精细配件", "cat": "家居摆件", "imgs": [["/images/samples/fine-part/main.jpg?v=1796042125-16446", "Studio photo"], ["/images/samples/fine-part/detail-1.jpg?v=1796042125-173610", "Detail photo"], ["/images/samples/fine-part/detail-2.jpg?v=1796042125-55855", "Detail photo"], ["/images/samples/fine-part/detail-3.jpg?v=1796042125-47110", "Detail photo"], ["/images/samples/fine-part/detail-4.jpg?v=1796042125-24156", "Detail photo"], ["/images/samples/fine-part/detail-5.jpg?v=1796042125-32923", "Detail photo"]]}, {"name": "开瓶器（弯柄款）", "cat": "餐厨用具", "imgs": [["/images/samples/corkscrew-bent/main.jpg?v=1796042125-35236", "Studio photo"], ["/images/samples/corkscrew-bent/detail-1.jpg?v=1796042125-49207", "Detail photo"], ["/images/samples/corkscrew-bent/detail-2.jpg?v=1796042125-116076", "Detail photo"], ["/images/samples/corkscrew-bent/detail-3.jpg?v=1796042125-64075", "Detail photo"]]}];
+  var pm=document.getElementById('pmodal'); if(!pm) return;
+  var pmImg=document.getElementById('pmImg'), pmName=document.getElementById('pmName'),
+      pmCat=document.getElementById('pmCat'), pmCount=document.getElementById('pmCount'),
+      pmThumbs=document.getElementById('pmThumbs');
+  var cur=0, idx=0;
+  function render(){
+    var p=DATA[cur];
+    pmName.textContent=p.name; pmCat.textContent=p.cat;
+    pmCount.textContent=(idx+1)+' / '+p.imgs.length+' · '+p.imgs[idx][1];
+    pmImg.src=p.imgs[idx][0]; pmImg.alt=p.name+' '+p.imgs[idx][1];
+    pmThumbs.innerHTML='';
+    p.imgs.forEach(function(im,i){
+      var b=document.createElement('button');
+      if(i===idx) b.className='on';
+      var t=document.createElement('img'); t.src=im[0]; t.alt='';
+      b.appendChild(t);
+      b.addEventListener('click',function(){ idx=i; render(); });
+      pmThumbs.appendChild(b);
+    });
+    var on=pmThumbs.querySelector('.on'); if(on) on.scrollIntoView({block:'nearest',inline:'nearest'});
+  }
+  function open(i){ cur=i; idx=0; render(); pm.classList.add('on'); document.body.style.overflow='hidden'; }
+  function close(){ pm.classList.remove('on'); document.body.style.overflow=''; pmImg.removeAttribute('src'); }
+  document.querySelectorAll('.gal-item').forEach(function(c){
+    c.addEventListener('click',function(){ open(+c.dataset.i); });
+  });
+  pm.querySelector('.pm-close').addEventListener('click',close);
+  pm.addEventListener('click',function(e){ if(e.target===pm) close(); });
+  document.addEventListener('keydown',function(e){
+    if(!pm.classList.contains('on')) return;
+    if(e.key==='Escape') close();
+    if(e.key==='ArrowLeft'){ idx=(idx-1+DATA[cur].imgs.length)%DATA[cur].imgs.length; render(); }
+    if(e.key==='ArrowRight'){ idx=(idx+1)%DATA[cur].imgs.length; render(); }
+  });
+  pm.querySelector('.pm-prev').addEventListener('click',function(){ idx=(idx-1+DATA[cur].imgs.length)%DATA[cur].imgs.length; render(); });
+  pm.querySelector('.pm-next').addEventListener('click',function(){ idx=(idx+1)%DATA[cur].imgs.length; render(); });
+  var bar=document.querySelector('.gal-bar'), grid=document.querySelector('.gal-grid');
+  if(bar&&grid){
+    bar.addEventListener('click',function(e){
+      var b=e.target.closest('button'); if(!b) return;
+      bar.querySelectorAll('button').forEach(function(x){x.classList.remove('on');});
+      b.classList.add('on');
+      var f=b.dataset.f;
+      grid.querySelectorAll('.gal-item').forEach(function(it){
+        it.style.display=(f==='all'||it.dataset.c===f)?'':'none';
+      });
+    });
+  }
+})();
+</script>
 
-
+</body>
+</html>

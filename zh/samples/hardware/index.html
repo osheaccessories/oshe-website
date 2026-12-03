@@ -63,7 +63,7 @@ a.fp-num:hover{color:#ce2d28;}
         <a href="/zh/samples/zipper/">不锈钢拉链</a>
         <a href="/zh/samples/utensil/">不锈钢器具</a>
       </div></div>
-      <a href="/zh/factory/">关于我们</a>
+      <a href="/zh/about/">关于我们</a>
       <a href="/zh/blog/">行业笔记</a>
       <a href="#contact">联系我们</a>
     </nav>
@@ -120,7 +120,7 @@ a.fp-num:hover{color:#ce2d28;}
         <h4>公司</h4>
         <ul>
           <li><a href="/zh/samples/">样品展示</a></li>
-          <li><a href="/zh/factory/">关于我们</a></li>
+          <li><a href="/zh/about/">关于我们</a></li>
           <li><a href="/zh/blog/">行业笔记</a></li>
           <li><a href="/zh/#contact">联系我们</a></li>
         </ul>
@@ -175,5 +175,71 @@ a.fp-num:hover{color:#ce2d28;}
 })();
 </script>
 
+<div class="pmodal" id="pmodal">
+  <div class="pm-box">
+    <button class="pm-close" type="button" aria-label="Close">×</button>
+    <div class="pm-head"><b id="pmName"></b><span id="pmCat"></span><span class="pm-count" id="pmCount"></span></div>
+    <div class="pm-stage">
+      <button class="pm-arrow pm-prev" type="button" aria-label="Previous">‹</button>
+      <img id="pmImg" alt="">
+      <button class="pm-arrow pm-next" type="button" aria-label="Next">›</button>
+    </div>
+    <div class="pm-thumbs" id="pmThumbs"></div>
+  </div>
+</div>
+<script>
+(function(){
+  var DATA=[{"name": "皮带扣", "cat": "五金配件", "imgs": [["/images/samples/belt-buckle/main.jpg?v=1796042125-45056", "Studio photo"], ["/images/samples/belt-buckle/main-2.jpg?v=1796042125-39742", "Studio photo"], ["/images/samples/belt-buckle/detail-1.jpg?v=1796042125-283718", "Detail photo"], ["/images/samples/belt-buckle/detail-2.jpg?v=1796042125-61937", "Detail photo"], ["/images/samples/belt-buckle/detail-3.jpg?v=1796042125-82692", "Detail photo"]]}, {"name": "双D扣", "cat": "五金配件", "imgs": [["/images/samples/double-d-ring/main.jpg?v=1796042125-33845", "Studio photo"], ["/images/samples/double-d-ring/main-2.jpg?v=1796042125-37458", "Studio photo"], ["/images/samples/double-d-ring/detail-1.jpg?v=1796042125-66862", "Detail photo"], ["/images/samples/double-d-ring/detail-2.jpg?v=1796042125-69059", "Detail photo"], ["/images/samples/double-d-ring/detail-3.jpg?v=1796042125-69207", "Detail photo"]]}, {"name": "锁", "cat": "五金配件", "imgs": [["/images/samples/padlock/main.jpg?v=1796042125-55940", "Studio photo"], ["/images/samples/padlock/main-2.jpg?v=1796042125-53452", "Studio photo"], ["/images/samples/padlock/detail-1.jpg?v=1796042125-62821", "Detail photo"]]}, {"name": "C勾扣·旋转款", "cat": "五金配件", "imgs": [["/images/samples/c-snap-hook/main.jpg?v=1796042125-52160", "Studio photo"], ["/images/samples/c-snap-hook/detail-1.jpg?v=1796042125-64844", "Detail photo"]]}, {"name": "C勾扣·T形杆款", "cat": "五金配件", "imgs": [["/images/samples/c-snap-hook-tbar/main.jpg?v=1796042125-51532", "Studio photo"], ["/images/samples/c-snap-hook-tbar/detail-1.jpg?v=1796042125-72353", "Detail photo"], ["/images/samples/c-snap-hook-tbar/detail-2.jpg?v=1796042125-56375", "Detail photo"]]}, {"name": "D勾扣", "cat": "五金配件", "imgs": [["/images/samples/d-snap-hook/main.jpg?v=1796042125-37541", "Studio photo"], ["/images/samples/d-snap-hook/detail-1.jpg?v=1796042125-57312", "Detail photo"], ["/images/samples/d-snap-hook/detail-2.jpg?v=1796042125-57785", "Detail photo"]]}, {"name": "D扣", "cat": "五金配件", "imgs": [["/images/samples/d-ring/main.jpg?v=1796042125-41437", "Studio photo"]]}, {"name": "拧锁", "cat": "五金配件", "imgs": [["/images/samples/screw-lock/main.jpg?v=1796042125-40539", "Studio photo"], ["/images/samples/screw-lock/main-2.jpg?v=1796042125-37817", "Studio photo"], ["/images/samples/screw-lock/detail-1.jpg?v=1796042125-136094", "Detail photo"], ["/images/samples/screw-lock/detail-2.jpg?v=1796042125-98639", "Detail photo"]]}, {"name": "磁铁包扣", "cat": "五金配件", "imgs": [["/images/samples/magnet-snap/main.jpg?v=1796042125-39642", "Studio photo"], ["/images/samples/magnet-snap/detail-1.jpg?v=1796042125-131593", "Detail photo"], ["/images/samples/magnet-snap/detail-2.jpg?v=1796042125-114988", "Detail photo"], ["/images/samples/magnet-snap/detail-3.jpg?v=1796042125-65864", "Detail photo"], ["/images/samples/magnet-snap/detail-4.jpg?v=1796042125-102121", "Detail photo"]]}, {"name": "大鸡眼", "cat": "五金配件", "imgs": [["/images/samples/big-eyelet/main.jpg?v=1796042125-45494", "Studio photo"], ["/images/samples/big-eyelet/main-2.jpg?v=1796042125-28901", "Studio photo"], ["/images/samples/big-eyelet/detail-1.jpg?v=1796042125-94992", "Detail photo"]]}, {"name": "翻盖锁", "cat": "五金配件", "imgs": [["/images/samples/flip-lock/main.jpg?v=1796042125-47925", "Studio photo"], ["/images/samples/flip-lock/main-2.jpg?v=1796042125-47925", "Studio photo"], ["/images/samples/flip-lock/detail-1.jpg?v=1796042125-132717", "Detail photo"], ["/images/samples/flip-lock/detail-2.jpg?v=1796042125-50472", "Detail photo"], ["/images/samples/flip-lock/detail-3.jpg?v=1796042125-132717", "Detail photo"], ["/images/samples/flip-lock/detail-4.jpg?v=1796042125-50472", "Detail photo"]]}, {"name": "拱桥", "cat": "五金配件", "imgs": [["/images/samples/arch-handle/main.jpg?v=1796042125-25257", "Studio photo"], ["/images/samples/arch-handle/main-2.jpg?v=1796042125-29082", "Studio photo"], ["/images/samples/arch-handle/detail-1.jpg?v=1796042125-158042", "Detail photo"], ["/images/samples/arch-handle/detail-2.jpg?v=1796042125-43428", "Detail photo"], ["/images/samples/arch-handle/detail-3.jpg?v=1796042125-49171", "Detail photo"]]}, {"name": "勾扣", "cat": "五金配件", "imgs": [["/images/samples/snap-hook/main.jpg?v=1796042125-45759", "Studio photo"], ["/images/samples/snap-hook/main-2.jpg?v=1796042125-42577", "Studio photo"], ["/images/samples/snap-hook/main-3.jpg?v=1796042125-58969", "Studio photo"], ["/images/samples/snap-hook/main-4.jpg?v=1796042125-43750", "Studio photo"], ["/images/samples/snap-hook/main-5.jpg?v=1796042125-59835", "Studio photo"], ["/images/samples/snap-hook/main-6.jpg?v=1796042125-41862", "Studio photo"], ["/images/samples/snap-hook/detail-1.jpg?v=1796042125-110923", "Detail photo"], ["/images/samples/snap-hook/detail-2.jpg?v=1796042125-121242", "Detail photo"], ["/images/samples/snap-hook/detail-3.jpg?v=1796042125-111537", "Detail photo"], ["/images/samples/snap-hook/detail-4.jpg?v=1796042125-62472", "Detail photo"], ["/images/samples/snap-hook/detail-5.jpg?v=1796042125-160648", "Detail photo"]]}, {"name": "鸡眼", "cat": "五金配件", "imgs": [["/images/samples/eyelet/main.jpg?v=1796042125-24525", "Studio photo"], ["/images/samples/eyelet/main-2.jpg?v=1796042125-31889", "Studio photo"], ["/images/samples/eyelet/detail-1.jpg?v=1796042125-124064", "Detail photo"], ["/images/samples/eyelet/detail-2.jpg?v=1796042125-59301", "Detail photo"], ["/images/samples/eyelet/detail-3.jpg?v=1796042125-262390", "Detail photo"]]}, {"name": "肩带扣", "cat": "五金配件", "imgs": [["/images/samples/shoulder-buckle/main.jpg?v=1796042125-60427", "Studio photo"], ["/images/samples/shoulder-buckle/main-2.jpg?v=1796042125-64201", "Studio photo"], ["/images/samples/shoulder-buckle/detail-1.jpg?v=1796042125-56950", "Detail photo"], ["/images/samples/shoulder-buckle/detail-2.jpg?v=1796042125-61917", "Detail photo"]]}, {"name": "脚钉", "cat": "五金配件", "imgs": [["/images/samples/foot-stud/main.jpg?v=1796042125-27124", "Studio photo"], ["/images/samples/foot-stud/detail-1.jpg?v=1796042125-59694", "Detail photo"], ["/images/samples/foot-stud/detail-2.jpg?v=1796042125-41638", "Detail photo"], ["/images/samples/foot-stud/detail-3.jpg?v=1796042125-209006", "Detail photo"]]}, {"name": "开口D扣", "cat": "五金配件", "imgs": [["/images/samples/open-d-ring/main.jpg?v=1796042125-36429", "Studio photo"], ["/images/samples/open-d-ring/main-2.jpg?v=1796042125-23250", "Studio photo"], ["/images/samples/open-d-ring/detail-1.jpg?v=1796042125-52363", "Detail photo"]]}, {"name": "拉链头", "cat": "五金配件", "imgs": [["/images/samples/zipper-pull/main.jpg?v=1796042125-53037", "Studio photo"], ["/images/samples/zipper-pull/detail-1.jpg?v=1796042125-166199", "Detail photo"], ["/images/samples/zipper-pull/detail-2.jpg?v=1796042125-93892", "Detail photo"]]}, {"name": "拉牌", "cat": "五金配件", "imgs": [["/images/samples/zipper-tab/main.jpg?v=1796042125-46764", "Studio photo"], ["/images/samples/zipper-tab/main-2.jpg?v=1796042125-56718", "Studio photo"], ["/images/samples/zipper-tab/main-3.jpg?v=1796042125-39066", "Studio photo"], ["/images/samples/zipper-tab/main-4.jpg?v=1796042125-41271", "Studio photo"]]}, {"name": "马蹄扣", "cat": "五金配件", "imgs": [["/images/samples/horse-shoe-buckle/main.jpg?v=1796042125-46573", "Studio photo"], ["/images/samples/horse-shoe-buckle/detail-1.jpg?v=1796042125-210599", "Detail photo"], ["/images/samples/horse-shoe-buckle/detail-2.jpg?v=1796042125-85881", "Detail photo"]]}];
+  var pm=document.getElementById('pmodal'); if(!pm) return;
+  var pmImg=document.getElementById('pmImg'), pmName=document.getElementById('pmName'),
+      pmCat=document.getElementById('pmCat'), pmCount=document.getElementById('pmCount'),
+      pmThumbs=document.getElementById('pmThumbs');
+  var cur=0, idx=0;
+  function render(){
+    var p=DATA[cur];
+    pmName.textContent=p.name; pmCat.textContent=p.cat;
+    pmCount.textContent=(idx+1)+' / '+p.imgs.length+' · '+p.imgs[idx][1];
+    pmImg.src=p.imgs[idx][0]; pmImg.alt=p.name+' '+p.imgs[idx][1];
+    pmThumbs.innerHTML='';
+    p.imgs.forEach(function(im,i){
+      var b=document.createElement('button');
+      if(i===idx) b.className='on';
+      var t=document.createElement('img'); t.src=im[0]; t.alt='';
+      b.appendChild(t);
+      b.addEventListener('click',function(){ idx=i; render(); });
+      pmThumbs.appendChild(b);
+    });
+    var on=pmThumbs.querySelector('.on'); if(on) on.scrollIntoView({block:'nearest',inline:'nearest'});
+  }
+  function open(i){ cur=i; idx=0; render(); pm.classList.add('on'); document.body.style.overflow='hidden'; }
+  function close(){ pm.classList.remove('on'); document.body.style.overflow=''; pmImg.removeAttribute('src'); }
+  document.querySelectorAll('.gal-item').forEach(function(c){
+    c.addEventListener('click',function(){ open(+c.dataset.i); });
+  });
+  pm.querySelector('.pm-close').addEventListener('click',close);
+  pm.addEventListener('click',function(e){ if(e.target===pm) close(); });
+  document.addEventListener('keydown',function(e){
+    if(!pm.classList.contains('on')) return;
+    if(e.key==='Escape') close();
+    if(e.key==='ArrowLeft'){ idx=(idx-1+DATA[cur].imgs.length)%DATA[cur].imgs.length; render(); }
+    if(e.key==='ArrowRight'){ idx=(idx+1)%DATA[cur].imgs.length; render(); }
+  });
+  pm.querySelector('.pm-prev').addEventListener('click',function(){ idx=(idx-1+DATA[cur].imgs.length)%DATA[cur].imgs.length; render(); });
+  pm.querySelector('.pm-next').addEventListener('click',function(){ idx=(idx+1)%DATA[cur].imgs.length; render(); });
+  var bar=document.querySelector('.gal-bar'), grid=document.querySelector('.gal-grid');
+  if(bar&&grid){
+    bar.addEventListener('click',function(e){
+      var b=e.target.closest('button'); if(!b) return;
+      bar.querySelectorAll('button').forEach(function(x){x.classList.remove('on');});
+      b.classList.add('on');
+      var f=b.dataset.f;
+      grid.querySelectorAll('.gal-item').forEach(function(it){
+        it.style.display=(f==='all'||it.dataset.c===f)?'':'none';
+      });
+    });
+  }
+})();
+</script>
 
-
+</body>
+</html>
