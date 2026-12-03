@@ -108,7 +108,7 @@ h3{font-size:clamp(17px,1.5vw,20px);}
   font-size:10.5px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;
   color:var(--muted);padding-left:9px;border-left:1px solid var(--line-dark);
 }
-.nav-links{display:flex;gap:clamp(16px,2.2vw,34px);font-size:14.5px;font-weight:500;}
+.nav-links{display:flex;align-items:center;gap:clamp(16px,2.2vw,34px);font-size:14.5px;font-weight:500;white-space:nowrap;}
 .nav-links a{color:var(--ink-2);padding:6px 0;border-bottom:1px solid transparent;}
 .nav-links a:hover{color:var(--ink);border-color:var(--ink);}
 .nav-actions{display:flex;align-items:center;gap:14px;}
@@ -491,3 +491,30 @@ a.fp-num:hover{color:var(--accent);}
 .feat-more{margin-top:24px;text-align:center;}
 @media(max-width:640px){.feat-grid{grid-template-columns:repeat(2,1fr);}}
 
+
+/* ---------- capability / in-house process (factory + home + product) ---------- */
+.capability-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(16px,2vw,26px);}
+.capability-card{border:1px solid var(--line);background:#fff;overflow:hidden;display:block;transition:border-color .18s ease,transform .18s ease;}
+.capability-card:hover{border-color:var(--accent);transform:translateY(-3px);}
+.capability-media{aspect-ratio:16/10;overflow:hidden;background:var(--bg-soft);}
+.capability-media img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .45s ease;}
+.capability-card:hover .capability-media img{transform:scale(1.03);}
+.capability-body{padding:20px 22px 24px;}
+.capability-body .cap-num{font-size:12px;letter-spacing:.14em;color:var(--accent);font-weight:700;display:block;margin-bottom:8px;}
+.capability-body h3{font-size:18px;margin-bottom:8px;color:var(--ink);}
+.capability-body p{font-size:13.5px;color:var(--muted);line-height:1.62;}
+.capability-note{margin-top:26px;padding:18px 22px;background:var(--bg-deep);color:#e8e9ec;font-size:14px;line-height:1.6;}
+.capability-note b{color:#fff;}
+@media(max-width:640px){.capability-grid{grid-template-columns:1fr;}}
+
+/* ---------- how it's made — workshop photo strip on product pages ---------- */
+.howmade{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;}
+.howmade figure{border:1px solid var(--line);background:#fff;}
+.howmade img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;}
+.howmade figcaption{padding:9px 11px 11px;font-size:12.5px;color:var(--ink-2);font-weight:500;}
+@media(max-width:640px){.howmade{grid-template-columns:repeat(2,1fr);}}
+
+/* ---------- five-step process ---------- */
+.steps--5{grid-template-columns:repeat(5,1fr);}
+@media(max-width:1024px){.steps--5{grid-template-columns:repeat(2,1fr);}.steps--5 .step:nth-child(odd){padding-left:0;border-left:0;}.steps--5 .step:nth-child(even){padding-left:20px;}}
+@media(max-width:640px){.steps--5{grid-template-columns:1fr;}.steps--5 .step,.steps--5 .step:nth-child(even){padding-left:0;border-left:0;padding-top:24px;}.steps--5 .step + .step{border-top:1px solid var(--line);}}
