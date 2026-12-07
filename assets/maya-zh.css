@@ -217,3 +217,46 @@ a.fp-num:hover,.fp-wa{color:var(--wine);border-color:var(--wine);}
   .mf-grid{grid-template-columns:1fr 1fr;gap:34px;}
   .mf-contact{grid-column:1/-1;}
 }
+
+/* ===== SKU detail layout (Chinese) ===== */
+.mm-detail{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,5vw,76px);padding:clamp(26px,3.5vw,48px) 0 10px;align-items:start;}
+.mm-gallery-main{background:#f4f2ee;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;padding:26px;overflow:hidden;}
+.mm-gallery-main img{width:100%;height:100%;object-fit:contain;max-height:560px;}
+.mm-thumbs{display:flex;gap:9px;flex-wrap:wrap;margin-top:12px;}
+.mm-thumbs img{width:66px;height:66px;object-fit:contain;background:#f4f2ee;border:1px solid var(--line);padding:3px;cursor:pointer;}
+.mm-thumbs img:hover,.mm-thumbs img.on{border-color:var(--wine);}
+.mm-info-cat{font:500 11px/1 var(--sans);letter-spacing:.14em;color:var(--wine);}
+.mm-info h1{font:500 clamp(30px,3.6vw,48px)/1.2 var(--serif);color:var(--wine);margin:16px 0 22px;}
+.mm-info-lead{font:400 15px/1.85 var(--sans);color:var(--ink-2);max-width:520px;}
+.mm-sku{font:500 13px/1.5 var(--sans);color:var(--muted);margin-top:26px;padding-top:18px;border-top:1px solid var(--line);}
+.mm-sku b{color:var(--wine);font-weight:600;}
+.mm-placeholder{background:#fbf3ec;border-left:3px solid var(--wine);padding:10px 14px;font:400 13px/1.6 var(--sans);color:#8a5a3a;margin-top:14px;}
+.mm-fields{margin-top:38px;border-top:1px solid var(--line);}
+.mm-fields h3{font:500 22px/1.2 var(--serif);color:var(--wine);margin:26px 0 14px;}
+.mm-field{display:grid;grid-template-columns:150px 1fr;gap:18px;padding:13px 0;border-bottom:1px solid var(--line);font:400 14px/1.6 var(--sans);}
+.mm-field dt{color:var(--muted);}
+.mm-field dd{margin:0;color:var(--ink);}
+.mm-field dd.ph{color:#b08d6e;font-style:italic;}
+.mm-desc{margin-top:40px;padding-top:8px;border-top:1px solid var(--line);}
+.mm-desc h3{font:500 22px/1.2 var(--serif);color:var(--wine);margin:22px 0 12px;}
+.mm-desc p{font:400 14px/1.85 var(--sans);color:var(--ink);}
+@media(max-width:900px){
+  .mm-detail{grid-template-columns:1fr;}
+  .mm-field{grid-template-columns:110px 1fr;}
+}
+
+/* 弹层内进入详情页链接 */
+.pm-detail-link{margin-left:auto;font:500 12px/1 var(--sans);color:var(--wine);border-bottom:1px solid var(--wine);padding-bottom:2px;white-space:nowrap;}
+.pm-detail-link:hover{color:var(--wine-dk);border-bottom-color:var(--wine-dk);}
+.pm-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;}
+
+/* ===== 厂房外观实拍画廊（关于我们页） ===== */
+.factory-gallery .fg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,22px);margin-top:clamp(24px,3vw,36px);}
+.factory-gallery figure{margin:0;background:#f4f2ee;border:1px solid var(--line);overflow:hidden;}
+.factory-gallery figure img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .5s ease;}
+.factory-gallery figure:hover img{transform:scale(1.03);}
+.factory-gallery figcaption{padding:11px 14px;font:400 12.5px/1.6 var(--sans);color:var(--muted);letter-spacing:.02em;}
+@media(max-width:760px){
+  .factory-gallery .fg-grid{grid-template-columns:1fr;}
+  .factory-gallery figure img{aspect-ratio:4/3;}
+}

@@ -21,7 +21,7 @@
 <link rel="alternate" hreflang="x-default" href="https://osheaccessories.com/samples/">
 <link rel="stylesheet" href="/assets/style.css?v=1796277699-28268">
 <link rel="stylesheet" href="/assets/zh.css?v=1793848433-2630">
-<link rel="stylesheet" href="/assets/maya-zh.css?v=1796632850-11473">
+<link rel="stylesheet" href="/assets/maya-zh.css?v=1796639805-14545">
 <meta name="web3forms-verify" content="622fb2ca-f8a6-48c6-940f-2927be959635">
 <style>
 /* critical: float panels + form feedback (self-contained) */
@@ -66,7 +66,7 @@ a.fp-num:hover{color:#ce2d28;}
       </div></div>
       <a href="/zh/factory/">关于我们</a>
       <a href="/zh/blog/">行业笔记</a>
-      <a href="#contact">联系我们</a>
+      <a href="/zh/#contact">联系我们</a>
     </nav>
     <div class="nav-actions">
       <div class="lang-switch"><a href="/samples/zipper/" hreflang="en">EN</a><a href="#" class="active">中文</a></div>
@@ -198,7 +198,7 @@ a.fp-num:hover{color:#ce2d28;}
 <div class="pmodal" id="pmodal">
   <div class="pm-box">
     <button class="pm-close" type="button" aria-label="Close">×</button>
-    <div class="pm-head"><b id="pmName"></b><span id="pmCat"></span><span class="pm-count" id="pmCount"></span></div>
+    <div class="pm-head"><b id="pmName"></b><span id="pmCat"></span><span class="pm-count" id="pmCount"></span><a class="pm-detail-link" id="pmDetail" href="#">查看完整详情 →</a></div>
     <div class="pm-stage">
       <button class="pm-arrow pm-prev" type="button" aria-label="Previous">‹</button>
       <img id="pmImg" alt="">
@@ -219,6 +219,8 @@ a.fp-num:hover{color:#ce2d28;}
     var p=DATA[cur];
     pmName.textContent=p.name; pmCat.textContent=p.cat;
     pmCount.textContent=(idx+1)+' / '+p.imgs.length+' · '+p.imgs[idx][1];
+    var dl=document.getElementById('pmDetail'); if(dl){var seg=p.imgs[0][0].split('/images/samples/')[1].split('/')[0].replace('%20','-'); dl.href='/zh/product/'+seg+'/';}
+    var dlink=document.getElementById('pmDetail'); if(dlink){ var seg=p.imgs[0][0].split('/images/samples/')[1].split('/')[0].replace('%20','-'); dlink.href='/zh/product/'+seg+'/'; }
     pmImg.src=p.imgs[idx][0]; pmImg.alt=p.name+' '+p.imgs[idx][1];
     pmThumbs.innerHTML='';
     p.imgs.forEach(function(im,i){

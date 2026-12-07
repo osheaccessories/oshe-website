@@ -239,3 +239,14 @@ a.fp-num:hover,.fp-wa{color:var(--wine);border-color:var(--wine);}
   .mf-grid{grid-template-columns:1fr 1fr;gap:34px;}
   .mf-contact{grid-column:1/-1;}
 }
+
+/* ===== Factory exterior gallery (about page) ===== */
+.factory-gallery .fg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,22px);margin-top:clamp(24px,3vw,36px);}
+.factory-gallery figure{margin:0;background:#f4f2ee;border:1px solid var(--line);overflow:hidden;}
+.factory-gallery figure img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .5s ease;}
+.factory-gallery figure:hover img{transform:scale(1.03);}
+.factory-gallery figcaption{padding:11px 14px;font:400 12.5px/1.5 var(--sans);color:var(--muted);letter-spacing:.02em;}
+@media(max-width:760px){
+  .factory-gallery .fg-grid{grid-template-columns:1fr;}
+  .factory-gallery figure img{aspect-ratio:4/3;}
+}
