@@ -50,6 +50,14 @@ a.fp-num:hover{color:#ce2d28;}
 .form-ok.fade,.form-err.fade{opacity:0;}
 .hp{position:absolute;left:-9999px;}
 </style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0DK2K63ETJ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-0DK2K63ETJ');
+</script>
 </head>
 <body>
 
@@ -266,5 +274,44 @@ a.fp-num:hover{color:#ce2d28;}
 })();
 </script>
 
+<!-- Oshe conversion events -->
+<script>
+(function(){
+  if (typeof gtag !== 'function') return;
+  var q = new URLSearchParams(location.search);
+  var okBox = document.querySelector('#formOk, .form-ok');
+  // 1. 询价表单提交成功（Web3Forms 回跳 ?sent=1；原页面脚本会清掉参数，故同时检测成功提示）
+  var sent = q.get('sent') === '1' || (okBox && !okBox.hidden);
+  if (sent && document.querySelector('form[action*="web3forms"]')) {
+    gtag('event', 'generate_lead', {
+      'method': 'web3forms',
+      'page_path': location.pathname
+    });
+  }
+  // 2. Request a quote / 获取报价 按钮点击
+  document.addEventListener('click', function(e){
+    var a = e.target.closest('a.btn');
+    if (!a) return;
+    var t = (a.textContent || '').replace(/\s+/g, ' ').trim();
+    if (/Request a quote|获取报价/i.test(t)) {
+      gtag('event', 'click_request_quote', {
+        'link_url': a.getAttribute('href') || '',
+        'page_path': location.pathname
+      });
+    }
+  });
+  // 3. 60 个 SKU 详情页浏览（带 SKU 与语言）
+  if (/^\/(?:products|zh\/product)\/[^/]+\/?$/.test(location.pathname) && document.querySelector('.mm-sku')) {
+    var sku = (document.querySelector('.mm-sku').textContent || '').match(/OSH-[A-Z]+-\d+/);
+    if (sku) {
+      gtag('event', 'view_product', {
+        'sku': sku[0],
+        'language': location.pathname.indexOf('/zh/') === 0 ? 'zh-CN' : 'en',
+        'page_path': location.pathname
+      });
+    }
+  }
+})();
+</script>
 </body>
 </html>
