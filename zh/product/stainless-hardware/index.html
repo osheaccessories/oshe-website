@@ -22,6 +22,7 @@
     document.head.appendChild(s);
     gtag('js', new Date());
     gtag('config', 'G-0DK2K63ETJ');
+    if (window.__osheInitEvents) window.__osheInitEvents();
   };
   try { if (localStorage.getItem('oshe_cookie_consent') === 'accepted') window.__osheLoadGA(); } catch(e){}
 </script>
@@ -30,12 +31,12 @@
 <p>正在跳转至 <a href="https://osheaccessories.com/zh/samples/hardware/">对应产品目录</a>…</p>
 <script>location.replace('https://osheaccessories.com/zh/samples/hardware/');</script>
 <!-- Cookie consent banner -->
-<div id="osheCookieBanner" role="dialog" aria-label="Cookie consent" hidden>
+<div id="osheCookieBanner" role="dialog" aria-label="Cookie 同意" hidden>
   <div class="ocb-inner">
-    <p class="ocb-text">We use cookies and Google Analytics to understand how visitors use our site, only with your consent. No analytics cookies are set before you accept. Read our <a href="/privacy-policy/">privacy policy</a></p>
+    <p class="ocb-text">我们仅在获得您的同意后使用 Cookie 和 Google Analytics 来了解访客如何使用本网站。在您同意之前，不会设置任何统计 Cookie。阅读我们的<a href="/zh/privacy-policy/">隐私政策</a></p>
     <div class="ocb-actions">
-      <button type="button" id="ocbAccept" class="ocb-btn ocb-primary">Accept all</button>
-      <button type="button" id="ocbDecline" class="ocb-btn">Decline</button>
+      <button type="button" id="ocbAccept" class="ocb-btn ocb-primary">全部接受</button>
+      <button type="button" id="ocbDecline" class="ocb-btn">拒绝</button>
     </div>
   </div>
 </div>

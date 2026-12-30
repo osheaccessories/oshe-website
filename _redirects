@@ -1,24 +1,20 @@
-# Oshe — Cloudflare Pages 重定向规则
-#
-# 当前：osheaccessories.com 为主站
-# 将来：拉链量产、oshezipper.com 成为主站时，把下面两段注释状态对调即可
-#       无需迁移任何内容，一条规则完成全站切换
+# Oshe - Cloudflare Pages redirects
+# Current primary domain: osheaccessories.com
+# Future: when oshezipper.com becomes primary, swap the comments on the two blocks below.
 
-# ── 阶段 1（当前）：主站 osheaccessories.com
-#    如需 oshezipper.com 暂时跳到主站，启用下面这段
+# Stage 1 (current): primary osheaccessories.com
 # https://oshezipper.com/*  https://osheaccessories.com/:splat  301!
 
-# ── 阶段 2（将来）：主站 oshezipper.com
-#    把上面那段注释掉，启用下面这段，即可让旧域名全站 301 到新域名
+# Stage 2 (future): primary oshezipper.com
 # https://osheaccessories.com/*  https://oshezipper.com/:splat  301!
 
-# 可选的 www / 裸域统一（推荐，避免重复内容）
+# Canonicalize www to apex
 # https://www.osheaccessories.com/*  https://osheaccessories.com/:splat  301!
 
-# 仓库误传的 oshe-site/ 子文件夹 → 301 回根目录（避免重复内容影响 SEO）
+# Repo subfolder uploaded by mistake -> 301 back to root
 /oshe-site/*  https://osheaccessories.com/:splat  301!
 
-# ── 旧目录半成品页 301 到真实 SKU / 分类目录（避免两套目录割裂）
+# Legacy half-finished folders -> 301 to real SKU / category pages
 /products/stainless-d-rings/  https://osheaccessories.com/products/d-ring/  301!
 /products/stainless-o-rings/  https://osheaccessories.com/samples/hardware/  301!
 /products/stainless-triangle-rings/  https://osheaccessories.com/samples/hardware/  301!

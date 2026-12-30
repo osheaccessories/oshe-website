@@ -84,6 +84,7 @@ a.fp-num:hover{color:#b3502a;}
     document.head.appendChild(s);
     gtag('js', new Date());
     gtag('config', 'G-0DK2K63ETJ');
+    if (window.__osheInitEvents) window.__osheInitEvents();
   };
   try { if (localStorage.getItem('oshe_cookie_consent') === 'accepted') window.__osheLoadGA(); } catch(e){}
 </script>
@@ -578,8 +579,9 @@ a.fp-num:hover{color:#b3502a;}
 
 <!-- Oshe conversion events -->
 <script>
-(function(){
-  if (!window.__osheGaLoaded || typeof gtag !== 'function') return;
+window.__osheInitEvents = function(){
+  if (window.__osheEventsBound || !window.__osheGaLoaded || typeof gtag !== 'function') return;
+  window.__osheEventsBound = true;
   var q = new URLSearchParams(location.search);
   var okBox = document.querySelector('#formOk, .form-ok');
   // 1. 询价表单提交成功（Web3Forms 回跳 ?sent=1；原页面脚本会清掉参数，故同时检测成功提示）
@@ -613,7 +615,8 @@ a.fp-num:hover{color:#b3502a;}
       });
     }
   }
-})();
+};
+if (window.__osheGaLoaded) window.__osheInitEvents();
 </script>
 <!-- Cookie consent banner -->
 <div id="osheCookieBanner" role="dialog" aria-label="Cookie consent" hidden>

@@ -37,6 +37,7 @@ footer a{color:#7a1f2b;margin:0 6px}
     document.head.appendChild(s);
     gtag('js', new Date());
     gtag('config', 'G-0DK2K63ETJ');
+    if (window.__osheInitEvents) window.__osheInitEvents();
   };
   try { if (localStorage.getItem('oshe_cookie_consent') === 'accepted') window.__osheLoadGA(); } catch(e){}
 </script>
