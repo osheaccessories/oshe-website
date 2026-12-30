@@ -44,13 +44,22 @@ a.fp-num:hover{color:#ce2d28;}
 .form-ok.fade,.form-err.fade{opacity:0;}
 .hp{position:absolute;left:-9999px;}
 </style>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-0DK2K63ETJ"></script>
+<!-- Google tag (gtag.js) — loaded only after cookie consent -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-0DK2K63ETJ');
+  window.__osheGaLoaded = false;
+  window.__osheLoadGA = function(){
+    if (window.__osheGaLoaded) return;
+    window.__osheGaLoaded = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-0DK2K63ETJ';
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', 'G-0DK2K63ETJ');
+  };
+  try { if (localStorage.getItem('oshe_cookie_consent') === 'accepted') window.__osheLoadGA(); } catch(e){}
 </script>
 </head>
 <body>
@@ -131,6 +140,53 @@ a.fp-num:hover{color:#ce2d28;}
   </div>
 </section>
 
+
+<section class="section section--soft" id="enquiry">
+  <div class="container">
+    <div style="display:flex;flex-wrap:wrap;gap:40px;align-items:flex-start;">
+      <div style="flex:1 1 300px;">
+        <span class="eyebrow">Enquiry</span>
+        <h2 style="font-size:30px;margin:10px 0 14px;">Request a quote / samples</h2>
+        <p class="lead" style="margin:0;">Tell us the item, material and quantity you need. We reply within 12 working hours and can arrange samples.</p>
+      </div>
+      <div style="flex:1 1 340px;">
+        <div class="form-ok" id="formOk" hidden><span><b>Enquiry sent, thank you.</b> We will reply within 12 working hours.</span></div>
+        <form action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="622fb2ca-f8a6-48c6-940f-2927be959635">
+          <input type="hidden" name="subject" value="Oshe website enquiry — Hardware samples">
+          <input type="hidden" name="from_name" value="Oshe Website">
+          <input type="hidden" name="redirect_to" value="https://osheaccessories.com/samples/hardware/?sent=1#enquiry">
+          <div class="field-row">
+            <div class="field"><label>Name *</label><input type="text" name="name" required></div>
+            <div class="field"><label>Email *</label><input type="email" name="email" required></div>
+          </div>
+          <input type="hidden" name="category" value="Bag hardware — stainless steel">
+          <div class="field">
+            <label>Requirements *</label>
+            <textarea name="message" placeholder="e.g. #5 stainless zipper, 70 cm, black slider, 5,000 pcs. Sample needed before bulk." required></textarea>
+          </div>
+          <input type="checkbox" name="botcheck" class="hp" style="display:none" tabindex="-1" autocomplete="off">
+          <button type="submit" class="btn">Send enquiry</button>
+          <p class="form-note">Your details are used only to answer this enquiry.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+<script>
+(function(){
+  var p = new URLSearchParams(location.search);
+  var ok = document.getElementById('formOk');
+  var f = document.querySelector('form[action*="web3forms"]');
+  if (p.get('sent') === '1' && ok && f) {
+    ok.hidden = false; f.insertBefore(ok, f.firstChild);
+    ok.scrollIntoView({block:'center',behavior:'smooth'});
+    setTimeout(function(){ ok.classList.add('fade'); setTimeout(function(){ ok.hidden = true; }, 700); }, 6000);
+    history.replaceState(null, '', location.pathname + location.hash);
+  }
+})();
+</script>
+
 <footer class="site-footer mf-footer">
   <div class="container">
     <div class="mf-grid">
@@ -140,20 +196,19 @@ a.fp-num:hover{color:#ce2d28;}
         <p class="mf-phone">19098091064</p>
         <p class="mf-mail">sales@osheaccessories.com</p>
         <div class="mf-line"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M3 6.5l9 7 9-7"/></svg><span>sales@osheaccessories.com</span></div>
-        <div class="mf-line"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3.1.8.8-3-.2-.3A8 8 0 1 1 12 20zm4.4-6c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.6.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.2-1.4-1.3-1.6-.1-.2-.1-.4.1-.5.1-.1.3-.4.4-.5.1-.1.2-.3.2-.5 0-.2 0-.3-.1-.5-.1-.2-.6-1.2-.8-1.6-.2-.4-.4-.3-.6-.3h-.5c-.2 0-.5.1-.7.3-.2.2-.8.8-.8 2s.8 2.3 1 2.5c.2.2 1.6 2.4 3.9 3.4 1.9.8 2.3.6 2.7.6.4 0 1.4-.6 1.6-1.2.2-.6.2-1.1.1-1.2-.1-.1-.2-.2-.4-.3z"/></svg><span>WhatsApp - to be added</span></div>
       </div>
       <nav class="mf-col mf-nav">
         <a href="/">Home</a>
         <a href="/factory/">About</a>
         <a href="/samples/">Products</a>
-        <a href="/#verify">Resources</a>
+        <a href="/factory/">Resources</a>
         <a href="/blog/">Blog</a>
         <a href="/contact/">Contact</a>
       </nav>
       <div class="mf-col mf-side">
-        <form class="mf-search" onsubmit="return false;">
+        <form class="mf-search" action="/search/" method="get" role="search">
           <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>
-          <input type="search" placeholder="Search for products..." aria-label="Search products">
+          <input type="search" name="q" placeholder="Search for products..." aria-label="Search products">
         </form>
         <div class="mf-social">
           <span class="mf-soc" title="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></span>
@@ -164,6 +219,7 @@ a.fp-num:hover{color:#ce2d28;}
       </div>
     </div>
     <div class="foot-bottom">
+      <span><a href="/privacy-policy/">Privacy policy</a> · <a href="#" data-cookie-settings>Cookie settings</a></span>
       <span>© 2026 Oshe Accessories Co., Ltd.</span>
       <span>欧奢（东莞）五金有限公司 · All rights reserved</span>
     </div>
@@ -175,8 +231,8 @@ a.fp-num:hover{color:#ce2d28;}
   <div class="float-item">
     <button class="float-btn" type="button" aria-label="Phone">☎</button>
     <div class="float-panel">
-      <b>Phone / WhatsApp</b>
-      <span class="fp-num">+86 180 0275 8559</span>
+      <b>Phone</b>
+      <span class="fp-num">+8619098091064</span>
     </div>
   </div>
   <div class="float-item">
@@ -230,7 +286,7 @@ a.fp-num:hover{color:#ce2d28;}
 <!-- Oshe conversion events -->
 <script>
 (function(){
-  if (typeof gtag !== 'function') return;
+  if (!window.__osheGaLoaded || typeof gtag !== 'function') return;
   var q = new URLSearchParams(location.search);
   var okBox = document.querySelector('#formOk, .form-ok');
   // 1. 询价表单提交成功（Web3Forms 回跳 ?sent=1；原页面脚本会清掉参数，故同时检测成功提示）
@@ -266,5 +322,47 @@ a.fp-num:hover{color:#ce2d28;}
   }
 })();
 </script>
+<!-- Cookie consent banner -->
+<div id="osheCookieBanner" role="dialog" aria-label="Cookie consent" hidden>
+  <div class="ocb-inner">
+    <p class="ocb-text">We use cookies and Google Analytics to understand how visitors use our site, only with your consent. No analytics cookies are set before you accept. Read our <a href="/privacy-policy/">privacy policy</a></p>
+    <div class="ocb-actions">
+      <button type="button" id="ocbAccept" class="ocb-btn ocb-primary">Accept all</button>
+      <button type="button" id="ocbDecline" class="ocb-btn">Decline</button>
+    </div>
+  </div>
+</div>
+<style>
+#osheCookieBanner{position:fixed;left:0;right:0;bottom:0;z-index:99999;background:#16181c;color:#f6f3ef;border-top:1px solid #45343a;box-shadow:0 -8px 30px rgba(0,0,0,.18);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+#osheCookieBanner[hidden]{display:none!important}
+.ocb-inner{max-width:1200px;margin:0 auto;padding:16px 24px;display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between}
+.ocb-text{margin:0;font-size:13px;line-height:1.6;color:#e8e3dd;flex:1 1 420px}
+.ocb-text a{color:#e6b6bd;text-decoration:underline}
+.ocb-actions{display:flex;gap:10px;flex-wrap:wrap}
+.ocb-btn{border:1px solid #6e747d;background:transparent;color:#f6f3ef;padding:9px 16px;font-size:13px;cursor:pointer;border-radius:2px}
+.ocb-btn:hover{border-color:#f6f3ef}
+.ocb-primary{background:#7a1f2b;border-color:#7a1f2b;color:#fff}
+.ocb-primary:hover{background:#5c1620;border-color:#5c1620}
+@media(max-width:600px){.ocb-inner{padding:14px 16px}.ocb-actions{width:100%}}
+</style>
+<script>
+(function(){
+  var banner = document.getElementById('osheCookieBanner');
+  var KEY = 'oshe_cookie_consent';
+  function get(){ try { return localStorage.getItem(KEY); } catch(e){ return null; } }
+  function set(v){ try { localStorage.setItem(KEY, v); } catch(e){} }
+  function show(){ banner.hidden = false; }
+  function hide(){ banner.hidden = true; }
+  function decide(v){ set(v); hide(); if (v === 'accepted' && window.__osheLoadGA) window.__osheLoadGA(); }
+  document.getElementById('ocbAccept').addEventListener('click', function(){ decide('accepted'); });
+  document.getElementById('ocbDecline').addEventListener('click', function(){ decide('declined'); });
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('[data-cookie-settings]');
+    if (a){ e.preventDefault(); show(); }
+  });
+  if (!get()) show();
+})();
+</script>
+
 </body>
 </html>

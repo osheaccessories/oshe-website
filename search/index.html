@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Search | Oshe</title>
+<meta name="description" content="Search Oshe stainless steel bag hardware, 316 stainless steel zippers and utensils.">
+<link rel="canonical" href="https://osheaccessories.com/search/">
+<style>
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#faf8f5;color:#16181c}
+header{border-bottom:1px solid #e7e2dc;background:#fff;padding:16px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+header b{font-size:20px;letter-spacing:.02em} header b em{color:#7a1f2b;font-style:normal}
+header nav{display:flex;gap:18px;font-size:13px} header a{color:#4a4f57;text-decoration:none} header a:hover{color:#7a1f2b}
+main{max-width:820px;margin:48px auto;padding:0 24px 80px}
+h1{font-size:28px;margin:0 0 20px}
+.s-form{display:flex;gap:10px;border:1px solid #d5cfc6;background:#fff;padding:6px 14px;align-items:center}
+.s-form input{flex:1;border:0;outline:0;padding:12px 0;font-size:15px;background:transparent}
+.s-meta{font-size:13px;color:#6e747d;margin:16px 0 10px}
+.s-item{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:14px 16px;border:1px solid #e7e2dc;background:#fff;margin-bottom:8px;text-decoration:none;color:#16181c}
+.s-item:hover{border-color:#7a1f2b} .s-item b{font-size:14px} .s-item span{font-size:12px;color:#8a8f97;white-space:nowrap}
+.s-empty{padding:24px;background:#fff;border:1px solid #e7e2dc;font-size:14px;color:#6e747d}
+footer{border-top:1px solid #e7e2dc;padding:24px;text-align:center;font-size:13px;color:#6e747d}
+footer a{color:#7a1f2b}
+</style>
+<!-- Google tag (gtag.js) — loaded only after cookie consent -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  window.__osheGaLoaded = false;
+  window.__osheLoadGA = function(){
+    if (window.__osheGaLoaded) return;
+    window.__osheGaLoaded = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-0DK2K63ETJ';
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', 'G-0DK2K63ETJ');
+  };
+  try { if (localStorage.getItem('oshe_cookie_consent') === 'accepted') window.__osheLoadGA(); } catch(e){}
+</script>
+</head>
+<body>
+<header><b>Oshe<em>.</em></b><nav><a href="/">Home</a><a href="/zh/">中文</a><a href="/contact/">Contact</a></nav></header>
+<main>
+<h1>Search products & pages</h1>
+<form class="s-form" onsubmit="return false;"><input id="sq" type="search" placeholder="Product name, SKU or keyword…" aria-label="Search products & pages"></form>
+<div class="s-meta" id="scount"></div>
+<div id="sres"></div>
+</main>
+<footer>© 2026 Oshe Accessories Co., Ltd. · <a href="/privacy-policy/">Privacy policy</a></footer>
+<script src="/assets/search.js" defer></script>
+<!-- Cookie consent banner -->
+<div id="osheCookieBanner" role="dialog" aria-label="Cookie consent" hidden>
+  <div class="ocb-inner">
+    <p class="ocb-text">We use cookies and Google Analytics to understand how visitors use our site, only with your consent. No analytics cookies are set before you accept. Read our <a href="/privacy-policy/">privacy policy</a></p>
+    <div class="ocb-actions">
+      <button type="button" id="ocbAccept" class="ocb-btn ocb-primary">Accept all</button>
+      <button type="button" id="ocbDecline" class="ocb-btn">Decline</button>
+    </div>
+  </div>
+</div>
+<style>
+#osheCookieBanner{position:fixed;left:0;right:0;bottom:0;z-index:99999;background:#16181c;color:#f6f3ef;border-top:1px solid #45343a;box-shadow:0 -8px 30px rgba(0,0,0,.18);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+#osheCookieBanner[hidden]{display:none!important}
+.ocb-inner{max-width:1200px;margin:0 auto;padding:16px 24px;display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between}
+.ocb-text{margin:0;font-size:13px;line-height:1.6;color:#e8e3dd;flex:1 1 420px}
+.ocb-text a{color:#e6b6bd;text-decoration:underline}
+.ocb-actions{display:flex;gap:10px;flex-wrap:wrap}
+.ocb-btn{border:1px solid #6e747d;background:transparent;color:#f6f3ef;padding:9px 16px;font-size:13px;cursor:pointer;border-radius:2px}
+.ocb-btn:hover{border-color:#f6f3ef}
+.ocb-primary{background:#7a1f2b;border-color:#7a1f2b;color:#fff}
+.ocb-primary:hover{background:#5c1620;border-color:#5c1620}
+@media(max-width:600px){.ocb-inner{padding:14px 16px}.ocb-actions{width:100%}}
+</style>
+<script>
+(function(){
+  var banner = document.getElementById('osheCookieBanner');
+  var KEY = 'oshe_cookie_consent';
+  function get(){ try { return localStorage.getItem(KEY); } catch(e){ return null; } }
+  function set(v){ try { localStorage.setItem(KEY, v); } catch(e){} }
+  function show(){ banner.hidden = false; }
+  function hide(){ banner.hidden = true; }
+  function decide(v){ set(v); hide(); if (v === 'accepted' && window.__osheLoadGA) window.__osheLoadGA(); }
+  document.getElementById('ocbAccept').addEventListener('click', function(){ decide('accepted'); });
+  document.getElementById('ocbDecline').addEventListener('click', function(){ decide('declined'); });
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('[data-cookie-settings]');
+    if (a){ e.preventDefault(); show(); }
+  });
+  if (!get()) show();
+})();
+</script>
+
+</body>
+</html>
