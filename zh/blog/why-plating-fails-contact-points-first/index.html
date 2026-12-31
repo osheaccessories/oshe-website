@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>为什么电镀总是从受力点先坏 | 欧奢</title>
+<meta name="description" content="拆解最常见的电镀客诉——铰链、孔圈边缘和扣合面先磨坏——以及避免它应该写进规格的几行字。">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://osheaccessories.com/zh/blog/why-plating-fails-contact-points-first/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Oshe">
+<meta property="og:title" content="为什么电镀总是从受力点先坏 | 欧奢">
+<meta property="og:description" content="拆解最常见的电镀客诉——铰链、孔圈边缘和扣合面先磨坏——以及避免它应该写进规格的几行字。">
+<meta property="og:url" content="https://osheaccessories.com/zh/blog/why-plating-fails-contact-points-first/">
+<meta property="og:image" content="https://osheaccessories.com/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://osheaccessories.com/blog/why-plating-fails-contact-points-first/">
+<link rel="alternate" hreflang="zh-CN" href="https://osheaccessories.com/zh/blog/why-plating-fails-contact-points-first/">
+<link rel="alternate" hreflang="x-default" href="https://osheaccessories.com/blog/why-plating-fails-contact-points-first/">
+<link rel="stylesheet" href="/assets/style.css?v=1796277699-28268">
+<link rel="stylesheet" href="/assets/zh.css?v=1793848433-2630">
+<link rel="stylesheet" href="/assets/maya-zh.css?v=1798700877-18978">
+<style>
+/* critical: float panels + form feedback (self-contained) */
+[hidden]{display:none!important;}
+.float{position:fixed;right:18px;bottom:20px;display:flex;flex-direction:column;gap:9px;z-index:200;}
+.float-item{position:relative;}
+.float-btn{width:48px;height:48px;border:1px solid #c9ccd1;background:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;border-radius:50%;color:#16181c;cursor:pointer;transition:background .18s,color .18s;font-family:inherit;}
+.float-btn:hover,.float-item.open .float-btn{background:#16181c;color:#fff;border-color:#16181c;}
+.float-panel{display:none;position:absolute;right:58px;bottom:0;min-width:210px;max-width:78vw;background:#fff;border:1px solid #c9ccd1;padding:15px 17px;font-size:14px;line-height:1.6;color:#3a3f47;z-index:210;}
+.float-item.open .float-panel{display:block;}
+.float-panel b{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#6e747d;margin-bottom:5px;font-weight:600;}
+.float-panel a{width:auto;height:auto;border:0;border-radius:0;background:transparent;padding:0;}
+.fp-num{display:block;font-size:13.5px;color:#16181c;margin-bottom:8px;}
+a.fp-num:hover{color:#ce2d28;}
+.fp-wa{display:inline-block;font-size:13px;color:#ce2d28;border-bottom:1px solid #ce2d28;}
+.fp-copy{display:inline-block;font-size:12px;padding:3px 10px;border:1px solid #c9ccd1;background:#fff;color:#3a3f47;cursor:pointer;border-radius:2px;}
+.fp-copy:hover{border-color:#16181c;color:#16181c;}
+.form-ok,.form-err{display:flex;gap:10px;align-items:flex-start;padding:16px 18px;margin-bottom:24px;font-size:14.5px;line-height:1.65;border-left:3px solid #ce2d28;background:#fbeceb;transition:opacity .7s;}
+.form-ok::before,.form-err::before{content:"\2713";font-weight:700;color:#ce2d28;line-height:1.6;}
+.form-err{border-left-color:#a02220;background:#fdeeed;}
+.form-err::before{content:"!";color:#a02220;}
+.form-ok b{display:block;margin-bottom:2px;}
+.form-ok.fade,.form-err.fade{opacity:0;}
+.hp{position:absolute;left:-9999px;}
+</style>
+<!-- Google tag (gtag.js) — loaded only after cookie consent -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  window.__osheGaLoaded = false;
+  window.__osheLoadGA = function(){
+    if (window.__osheGaLoaded) return;
+    window.__osheGaLoaded = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-0DK2K63ETJ';
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', 'G-0DK2K63ETJ');
+    if (window.__osheInitEvents) window.__osheInitEvents();
+  };
+  try { if (localStorage.getItem('oshe_cookie_consent') === 'accepted') window.__osheLoadGA(); } catch(e){}
+</script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>生产厂家 · 广东东莞长安 · 12年生产经验</span>
+    <span><a href="tel:+8619098091064">+8619098091064</a> &nbsp;/&nbsp; <a href="mailto:sales@osheaccessories.com">sales@osheaccessories.com</a></span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container nav">
+    <a href="/zh/" class="brand">欧奢<em>.</em><small>OSHE</small></a>
+    <nav class="nav-links">
+      <a href="/zh/product/">产品</a>
+      <a href="/zh/factory/">工厂</a>
+      <a href="/zh/#process">合作流程</a>
+      <a href="/zh/factory/">关于我们</a>
+      <a href="/zh/samples/">样品展示</a>
+      <a href="/zh/blog/">行业笔记</a>
+      <a href="/zh/#contact">联系我们</a>
+    </nav>
+    <div class="nav-actions">
+      <div class="lang-switch">
+        <a href="/blog/why-plating-fails-contact-points-first/" hreflang="en">EN</a>
+        <a href="/zh/blog/" class="active">中文</a>
+      </div>
+      <a href="/zh/#contact" class="btn btn--sm">索取报价</a>
+      <button class="menu-toggle" aria-label="菜单">☰</button>
+    </div>
+  </div>
+</header>
+
+<div class="container">
+  <div class="crumb"><a href="/zh/">首页</a> &nbsp;/&nbsp; <a href="/zh/blog/">行业笔记</a> &nbsp;/&nbsp; 电镀与磨损</div>
+</div>
+
+<article class="post-page">
+  <div class="post-head">
+    <span class="post-tag">制造</span>
+    <h1>为什么电镀总是从受力点先坏</h1>
+    <p class="post-meta">约 7 分钟阅读</p>
+  </div>
+  <div class="post-body">
+<p>我们听到最多的电镀客诉不是起皮，也不是鼓泡，而是磨损：镀层开箱时完美无瑕，然后最先在真正接触东西的地方变哑、发灰——弹簧扣的扣合面、鸡眼的孔圈边缘、锁的转轴。</p>
+<p>弄清为什么失效集中在这些点，才能把一句模糊的客诉变成可以写进规格的解决办法。</p>
+<h2>客诉的解剖</h2>
+<p>时间线总是相似：金色样品完美无瑕，第一批货也没问题。大约第三到第六个月，评价和退货开始指向同样的位置：扣不再亮，孔圈在与织带摩擦的地方发灰，拧锁手感变涩。没有人滥用产品——零件只是正常工作，而它表面那层薄金属没能扛住这份工作。</p>
+<h2>为什么受力点先坏</h2>
+<p><strong>镀层只有微米级厚度。</strong> 装饰性电镀通常几微米、最多二十微米左右。每一次扣合、旋转或摩擦都会磨掉一点。一个每天开合五十次的弹簧扣，扣合面一年要工作上万次——对抗的是一层比头发丝还薄的金属。</p>
+<p><strong>沉积天然不均匀。</strong> 电镀在电流密度高的地方（凸起的边缘和尖端）镀得厚，在电流密度低的地方（凹槽和内角）镀得薄。讽刺之处正在这里：锁的凹陷转轴——恰恰是零件互相摩擦的地方——镀层最薄；而不怎么磨损的凸出边缘却带着最多的金属。</p>
+<p><strong>破口处腐蚀最快。</strong> 一旦磨损在镀层上打开通道，下面暴露的基材只在一小块区域接触环境，四周是完好的贵镀层——大面积阴极包着一个小阳极。腐蚀恰好集中在磨损点并肉眼可见地扩散，这就是磨损点先发灰、再变哑、再出斑的原因。</p>
+<p><strong>汗液和盐分加速这一切。</strong> 手部接触把氯化物和水分带到正是被磨损的那些表面。受力点同时承受机械损伤和化学侵蚀。</p>
+<h2>通常的解决办法</h2>
+<ul>
+<li><strong>关键区域加厚。</strong> 挂镀配合辅助阳极或屏蔽，把更多金属镀到磨损处，而不是只顺着电流自然走。</li>
+<li><strong>更耐磨的镀层体系。</strong> 多层体系（铜–镍–铬）或 PVD 涂层的抗磨损能力远好于单层薄镍。</li>
+<li><strong>设计调整。</strong> 把摩擦接触挪到不显面，或在必须压合的镀层面上加垫圈分担。</li>
+<li><strong>更换基材。</strong> 实心不锈钢没有可磨穿的镀层——表面就是材料本身。我们的<a href="/zh/product/d-ring/">D 扣</a>、<a href="/zh/product/screw-lock/">拧锁</a>和<a href="/zh/product/eyelet/">鸡眼</a>正是出于这个原因采用实心不锈钢；需要金色或黑色时，用 PVD 直接在不锈钢表面成膜结合，而不是镀在压铸或黄铜基材上。</li>
+</ul>
+<h2>怎么把规格写清楚来避免它</h2>
+<ol>
+<li><strong>镀层体系与每层最小厚度</strong>，以微米计，<em>在指定测点测量</em>——必须包含一个凹陷测点，不能只测平面。</li>
+<li><strong>附着力</strong>——首件按 ASTM B571 做弯曲或热震测试。</li>
+<li><strong>耐腐蚀</strong>——成品零件做盐雾，写明小时数和判定终点（见我们的<a href="/zh/blog/salt-spray-test-astm-b117-explained/">盐雾测试一文</a>）。</li>
+<li><strong>耐磨</strong>——对活动接触部位做循环测试：例如开合 N 次，然后对照留样检查外观。</li>
+<li><strong>首件确认附厚度分布图</strong>——在你指定的测点做 XRF 读数，而不是电镀厂自选的位置。</li>
+</ol>
+<p>五条的共同逻辑：在零件真实生活和工作的位置测量。电镀规格失效的地方，正是没人想到要测的地方。</p>
+<h2>常见问题</h2>
+<p><strong>边缘镀得最厚，为什么反而先出白锈？</strong></p>
+<p>边缘也最暴露、最常被拿取、最容易被刮。厚度有帮助，但被反复摩擦的表面，再厚的镀层也会磨掉。</p>
+<p><strong>PVD 比电镀好吗？</strong></p>
+<p>就耐磨而言，通常是的——PVD 膜更硬，且在表面成膜结合而不是逐层堆积。但 PVD 不是厚镀层，锐边上仍可能被磨穿。它是更好的答案，不是无限的答案。</p>
+<p><strong>能不能直接写"镀层加厚"？</strong></p>
+<p>可以，但整体加厚推高成本，还可能让零件变脆。高效的做法是在接触区定向加厚，并配磨损测试——而不是到处加厚。</p>
+<p><strong>什么时候应该直接换成实心不锈钢？</strong></p>
+<p>当接触部位承力、每天使用、或接触汗液和盐分时——或者当客诉已经造成的损失超过材料差价时。实心不锈钢是直接消灭失效模式，而不是推迟它。</p>
+<h2>简短版</h2>
+<p>电镀先坏在零件被使用的地方，而不是盐雾箱里最难看的地方。把厚度、附着力、腐蚀和耐磨写进规格、定到指定接触点——或者把零件换成实心不锈钢，让这个失效模式彻底消失。</p>
+  </div>
+  <div class="post-cta">
+    <p>正在被电镀磨损客诉困扰？把失效样品和使用环境发给我们，我们会告诉你答案在于镀层厚度、更换镀层体系，还是把零件换成实心不锈钢。</p>
+    <a class="btn" href="/zh/#contact">获取报价 →</a>
+  </div>
+  <a class="post-back" href="/zh/blog/">← 返回行业笔记</a>
+</article>
+
+
+<section class="section section--soft" id="enquiry">
+  <div class="container">
+    <div style="display:flex;flex-wrap:wrap;gap:40px;align-items:flex-start;">
+      <div style="flex:1 1 300px;">
+        <span class="eyebrow">询价</span>
+        <h2 style="font-size:30px;margin:10px 0 14px;">获取报价 / 索取样品</h2>
+        <p class="lead" style="margin:0;">告诉我们您需要的款式、材质与数量，我们会在 12 个工作小时内回复，并可安排样品。</p>
+      </div>
+      <div style="flex:1 1 340px;">
+        <div class="form-ok" id="formOk" hidden><span><b>询价已提交，谢谢！</b> 我们会在工作时间内 12 小时回复您。</span></div>
+        <form action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="622fb2ca-f8a6-48c6-940f-2927be959635">
+          <input type="hidden" name="subject" value="Oshe website enquiry — 电镀磨损">
+          <input type="hidden" name="from_name" value="Oshe Website">
+          <input type="hidden" name="redirect_to" value="https://osheaccessories.com/zh/blog/why-plating-fails-contact-points-first/?sent=1#enquiry">
+          <div class="field-row">
+            <div class="field"><label>姓名 *</label><input type="text" name="name" required></div>
+            <div class="field"><label>邮箱 *</label><input type="email" name="email" required></div>
+          </div>
+          <input type="hidden" name="category" value="plating wear">
+          <div class="field">
+            <label>需求说明 *</label>
+            <textarea name="message" placeholder="例如：拧锁转轴磨损，附照片，年需求 10,000 件。" required></textarea>
+          </div>
+          <input type="checkbox" name="botcheck" class="hp" style="display:none" tabindex="-1" autocomplete="off">
+          <button type="submit" class="btn">提交询价</button>
+          <p class="form-note">您的信息仅用于回复本次询价，不会用于其他用途。</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+<script>
+(function(){
+  var p = new URLSearchParams(location.search);
+  var ok = document.getElementById('formOk');
+  var f = document.querySelector('form[action*="web3forms"]');
+  if (p.get('sent') === '1' && ok && f) {
+    ok.hidden = false; f.insertBefore(ok, f.firstChild);
+    ok.scrollIntoView({block:'center',behavior:'smooth'});
+    setTimeout(function(){ ok.classList.add('fade'); setTimeout(function(){ ok.hidden = true; }, 700); }, 6000);
+    history.replaceState(null, '', location.pathname + location.hash);
+  }
+})();
+</script>
+
+<footer class="site-footer mf-footer">
+  <div class="container">
+    <div class="mf-grid">
+      <div class="mf-col mf-contact">
+        <div class="brand">欧奢<em>.</em></div>
+        <p class="mf-addr">广东省东莞市长安镇厦边社区<br>大板地一路10号8幢<br>中国 广东 东莞</p>
+        <p class="mf-phone">+8619098091064</p>
+        <p class="mf-mail">sales@osheaccessories.com</p>
+        <div class="mf-line"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M3 6.5l9 7 9-7"/></svg><span>sales@osheaccessories.com</span></div>
+      </div>
+      <nav class="mf-col mf-nav">
+        <a href="/zh/">首页</a>
+        <a href="/zh/factory/">关于我们</a>
+        <a href="/zh/product/">产品</a>
+        <a href="/zh/samples/">样品展示</a>
+        <a href="/zh/blog/">行业笔记</a>
+        <a href="/zh/#contact">联系我们</a>
+      </nav>
+      <div class="mf-col mf-side">
+        <form class="mf-search" action="/zh/search/" method="get" role="search">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>
+          <input type="search" name="q" placeholder="搜索产品..." aria-label="搜索产品">
+        </form>
+        <div class="mf-social">
+          <span class="mf-soc" title="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></span>
+          <span class="mf-soc" title="YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12s0-3.1-.4-4.6a2.5 2.5 0 0 0-1.8-1.8C18.3 5.2 12 5.2 12 5.2s-6.3 0-7.8.4a2.5 2.5 0 0 0-1.8 1.8C2 8.9 2 12 2 12s0 3.1.4 4.6a2.5 2.5 0 0 0 1.8 1.8c1.5.4 7.8.4 7.8.4s6.3 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8C22 15.1 22 12 22 12zM10 15.5v-7l6 3.5-6 3.5z"/></svg></span>
+          <span class="mf-soc" title="X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.3 22H3.2l7.3-8.4L2.9 2h6.5l4.4 5.8L18.9 2zm-1.1 18h1.7L7.5 3.9H5.7L17.8 20z"/></svg></span>
+          <span class="mf-soc" title="TikTok"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.5 2h-3v13.2a2.7 2.7 0 1 1-2.7-2.7c.3 0 .6.1.9.2V9.6a5.7 5.7 0 1 0 4.8 5.6V8.1a6.4 6.4 0 0 0 3.6 1.1V6a3.5 3.5 0 0 1-3.6-4z"/></svg></span>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span><a href="/privacy-policy/">Privacy policy</a> · <a href="#" data-cookie-settings>Cookie settings</a></span>
+      <span>© 2026 欧奢（东莞）五金有限公司</span>
+      <span>Oshe Accessories Co., Ltd.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float">
+  <a class="float-enquire" href="#enquiry" aria-label="询盘">询盘</a>
+  <div class="float-item">
+    <button class="float-btn" type="button" data-panel="fTel" aria-label="电话">☎</button>
+    <div class="float-panel" id="fTel">
+      <b>电话 / WhatsApp</b>
+      <span class="fp-num">+8619098091064</span>
+      <!-- WhatsApp 注册后，删掉下面这行注释符号即可启用：
+      <a class="fp-wa" href="https://wa.me/8619098091064">WhatsApp 联系 →</a>
+      -->
+    </div>
+  </div>
+  <div class="float-item">
+    <button class="float-btn" type="button" data-panel="fMail" aria-label="邮箱">✉</button>
+    <div class="float-panel" id="fMail">
+      <b>电子邮箱</b>
+      <span class="fp-num">sales@osheaccessories.com</span>
+    </div>
+  </div>
+</div>
+<script>
+(function(){
+  var bar=document.querySelector('.float'); if(!bar) return;
+  bar.addEventListener('click',function(e){
+    var btn=e.target.closest('.float-btn');
+    if(!btn) return;
+    var item=btn.parentElement, was=item.classList.contains('open');
+    bar.querySelectorAll('.float-item.open').forEach(function(x){x.classList.remove('open');});
+    clearTimeout(bar._t);
+    if(!was){
+      item.classList.add('open');
+      bar._t=setTimeout(function(){ bar.querySelectorAll('.float-item.open').forEach(function(x){x.classList.remove('open');}); },7000);
+    }
+  });
+  document.addEventListener('click',function(e){ if(!bar.contains(e.target)) bar.querySelectorAll('.float-item.open').forEach(function(x){x.classList.remove('open');}); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') bar.querySelectorAll('.float-item.open').forEach(function(x){x.classList.remove('open');}); });
+})();
+</script>
+
+<!-- Oshe conversion events -->
+<script>
+window.__osheInitEvents = function(){
+  if (window.__osheEventsBound || !window.__osheGaLoaded || typeof gtag !== 'function') return;
+  window.__osheEventsBound = true;
+  var q = new URLSearchParams(location.search);
+  var okBox = document.querySelector('#formOk, .form-ok');
+  // 1. 询价表单提交成功（Web3Forms 回跳 ?sent=1；原页面脚本会清掉参数，故同时检测成功提示）
+  var sent = q.get('sent') === '1' || (okBox && !okBox.hidden);
+  if (sent && document.querySelector('form[action*="web3forms"]')) {
+    gtag('event', 'generate_lead', {
+      'method': 'web3forms',
+      'page_path': location.pathname
+    });
+  }
+  // 2. Request a quote / 获取报价 按钮点击
+  document.addEventListener('click', function(e){
+    var a = e.target.closest('a.btn');
+    if (!a) return;
+    var t = (a.textContent || '').replace(/\s+/g, ' ').trim();
+    if (/Request a quote|获取报价/i.test(t)) {
+      gtag('event', 'click_request_quote', {
+        'link_url': a.getAttribute('href') || '',
+        'page_path': location.pathname
+      });
+    }
+  });
+  // 3. 60 个 SKU 详情页浏览（带 SKU 与语言）
+  if (/^\/(?:products|zh\/product)\/[^/]+\/?$/.test(location.pathname) && (document.querySelector('.mm-sku') || document.querySelector('.mm-head-meta'))) {
+    var sku = ((document.querySelector('.mm-sku') || document.querySelector('.mm-head-meta')).textContent || '').match(/OSH-[A-Z]+-\d+/);
+    if (sku) {
+      gtag('event', 'view_product', {
+        'sku': sku[0],
+        'language': location.pathname.indexOf('/zh/') === 0 ? 'zh-CN' : 'en',
+        'page_path': location.pathname
+      });
+    }
+  }
+};
+if (window.__osheGaLoaded) window.__osheInitEvents();
+</script>
+<!-- Cookie consent banner -->
+<div id="osheCookieBanner" role="dialog" aria-label="Cookie 同意" hidden>
+  <div class="ocb-inner">
+    <p class="ocb-text">我们仅在获得您的同意后使用 Cookie 和 Google Analytics 来了解访客如何使用本网站。在您同意之前，不会设置任何统计 Cookie。阅读我们的<a href="/zh/privacy-policy/">隐私政策</a></p>
+    <div class="ocb-actions">
+      <button type="button" id="ocbAccept" class="ocb-btn ocb-primary">全部接受</button>
+      <button type="button" id="ocbDecline" class="ocb-btn">拒绝</button>
+    </div>
+  </div>
+</div>
+<style>
+#osheCookieBanner{position:fixed;left:0;right:0;bottom:0;z-index:99999;background:#16181c;color:#f6f3ef;border-top:1px solid #45343a;box-shadow:0 -8px 30px rgba(0,0,0,.18);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+#osheCookieBanner[hidden]{display:none!important}
+.ocb-inner{max-width:1200px;margin:0 auto;padding:16px 24px;display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between}
+.ocb-text{margin:0;font-size:13px;line-height:1.6;color:#e8e3dd;flex:1 1 420px}
+.ocb-text a{color:#e6b6bd;text-decoration:underline}
+.ocb-actions{display:flex;gap:10px;flex-wrap:wrap}
+.ocb-btn{border:1px solid #6e747d;background:transparent;color:#f6f3ef;padding:9px 16px;font-size:13px;cursor:pointer;border-radius:2px}
+.ocb-btn:hover{border-color:#f6f3ef}
+.ocb-primary{background:#7a1f2b;border-color:#7a1f2b;color:#fff}
+.ocb-primary:hover{background:#5c1620;border-color:#5c1620}
+@media(max-width:600px){.ocb-inner{padding:14px 16px}.ocb-actions{width:100%}}
+</style>
+<script>
+(function(){
+  var banner = document.getElementById('osheCookieBanner');
+  var KEY = 'oshe_cookie_consent';
+  function get(){ try { return localStorage.getItem(KEY); } catch(e){ return null; } }
+  function set(v){ try { localStorage.setItem(KEY, v); } catch(e){} }
+  function show(){ banner.hidden = false; }
+  function hide(){ banner.hidden = true; }
+  function decide(v){ set(v); hide(); if (v === 'accepted' && window.__osheLoadGA) window.__osheLoadGA(); }
+  document.getElementById('ocbAccept').addEventListener('click', function(){ decide('accepted'); });
+  document.getElementById('ocbDecline').addEventListener('click', function(){ decide('declined'); });
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('[data-cookie-settings]');
+    if (a){ e.preventDefault(); show(); }
+  });
+  if (!get()) show();
+})();
+</script>
+
+<script src="/assets/mobile-menu.js?v=1798696168-3018"></script>
+</body>
+</html>
