@@ -3,44 +3,45 @@
 # Future: when oshezipper.com becomes primary, swap the comments on the two blocks below.
 
 # Stage 1 (current): primary osheaccessories.com
-# https://oshezipper.com/*  https://osheaccessories.com/:splat  301!
+# https://oshezipper.com/*  https://osheaccessories.com/:splat  301
 
 # Stage 2 (future): primary oshezipper.com
-# https://osheaccessories.com/*  https://oshezipper.com/:splat  301!
+# https://osheaccessories.com/*  https://oshezipper.com/:splat  301
 
 # Canonicalize www to apex
-# https://www.osheaccessories.com/*  https://osheaccessories.com/:splat  301!
+# https://www.osheaccessories.com/*  https://osheaccessories.com/:splat  301
 
-# Repo subfolder uploaded by mistake -> 301 back to root
-/oshe-site/*  https://osheaccessories.com/:splat  301!
+# Legacy half-finished folders -> 301 to real SKU / category pages (static first)
 
-# Legacy half-finished folders -> 301 to real SKU / category pages
-/products/stainless-d-rings/  https://osheaccessories.com/products/d-ring/  301!
-/products/stainless-o-rings/  https://osheaccessories.com/samples/hardware/  301!
-/products/stainless-triangle-rings/  https://osheaccessories.com/samples/hardware/  301!
-/products/snap-hooks/  https://osheaccessories.com/products/snap-hook/  301!
-/products/stainless-c-snap-hooks/  https://osheaccessories.com/products/c-snap-hook/  301!
-/products/stainless-d-snap-hooks/  https://osheaccessories.com/products/d-snap-hook/  301!
-/products/adjuster-buckles/  https://osheaccessories.com/samples/hardware/  301!
-/products/stainless-belt-buckles/  https://osheaccessories.com/products/belt-buckle/  301!
-/products/eyelets-grommets/  https://osheaccessories.com/products/eyelet/  301!
-/products/rivets-studs/  https://osheaccessories.com/samples/hardware/  301!
-/products/stainless-arch-handles/  https://osheaccessories.com/products/arch-handle/  301!
-/products/stainless-shoulder-buckles/  https://osheaccessories.com/products/shoulder-buckle/  301!
-/products/stainless-lock-clasps/  https://osheaccessories.com/products/screw-lock/  301!
-/products/stainless-padlocks/  https://osheaccessories.com/products/padlock/  301!
-/products/zinc-alloy-buckles/  https://osheaccessories.com/samples/hardware/  301!
-/products/316-zipper-by-the-yard/  https://osheaccessories.com/samples/zipper/  301!
-/products/316-zipper-long-chain/  https://osheaccessories.com/samples/zipper/  301!
-/products/316-zipper-sliders/  https://osheaccessories.com/samples/zipper/  301!
-/products/316-zipper-pulls/  https://osheaccessories.com/products/zipper-pull/  301!
-/products/stainless-zipper-top-stops/  https://osheaccessories.com/products/top-bottom-stop/  301!
-/products/stainless-steel-utensils/  https://osheaccessories.com/samples/utensil/  301!
-/products/stainless-spoons/  https://osheaccessories.com/products/spoon/  301!
-/products/stainless-bowls/  https://osheaccessories.com/products/bowl/  301!
-/products/stainless-canisters/  https://osheaccessories.com/products/canister/  301!
-/products/stainless-kettles/  https://osheaccessories.com/products/kettle/  301!
-/products/bag-hardware-stainless/  https://osheaccessories.com/samples/hardware/  301!
-/zh/product/stainless-hardware/  https://osheaccessories.com/zh/samples/hardware/  301!
-/products/316-stainless-zipper/  https://osheaccessories.com/samples/zipper/  301!
-/zh/product/316-zipper/  https://osheaccessories.com/zh/samples/zipper/  301!
+/products/stainless-d-rings/  https://osheaccessories.com/products/d-ring/  301
+/products/stainless-o-rings/  https://osheaccessories.com/samples/hardware/  301
+/products/stainless-triangle-rings/  https://osheaccessories.com/samples/hardware/  301
+/products/snap-hooks/  https://osheaccessories.com/products/snap-hook/  301
+/products/stainless-c-snap-hooks/  https://osheaccessories.com/products/c-snap-hook/  301
+/products/stainless-d-snap-hooks/  https://osheaccessories.com/products/d-snap-hook/  301
+/products/adjuster-buckles/  https://osheaccessories.com/samples/hardware/  301
+/products/stainless-belt-buckles/  https://osheaccessories.com/products/belt-buckle/  301
+/products/eyelets-grommets/  https://osheaccessories.com/products/eyelet/  301
+/products/rivets-studs/  https://osheaccessories.com/samples/hardware/  301
+/products/stainless-arch-handles/  https://osheaccessories.com/products/arch-handle/  301
+/products/stainless-shoulder-buckles/  https://osheaccessories.com/products/shoulder-buckle/  301
+/products/stainless-lock-clasps/  https://osheaccessories.com/products/screw-lock/  301
+/products/stainless-padlocks/  https://osheaccessories.com/products/padlock/  301
+/products/zinc-alloy-buckles/  https://osheaccessories.com/samples/hardware/  301
+/products/316-zipper-by-the-yard/  https://osheaccessories.com/samples/zipper/  301
+/products/316-zipper-long-chain/  https://osheaccessories.com/samples/zipper/  301
+/products/316-zipper-sliders/  https://osheaccessories.com/samples/zipper/  301
+/products/316-zipper-pulls/  https://osheaccessories.com/products/zipper-pull/  301
+/products/stainless-zipper-top-stops/  https://osheaccessories.com/products/top-bottom-stop/  301
+/products/stainless-steel-utensils/  https://osheaccessories.com/samples/utensil/  301
+/products/stainless-spoons/  https://osheaccessories.com/products/spoon/  301
+/products/stainless-bowls/  https://osheaccessories.com/products/bowl/  301
+/products/stainless-canisters/  https://osheaccessories.com/products/canister/  301
+/products/stainless-kettles/  https://osheaccessories.com/products/kettle/  301
+/products/bag-hardware-stainless/  https://osheaccessories.com/samples/hardware/  301
+/zh/product/stainless-hardware/  https://osheaccessories.com/zh/samples/hardware/  301
+/products/316-stainless-zipper/  https://osheaccessories.com/samples/zipper/  301
+/zh/product/316-zipper/  https://osheaccessories.com/zh/samples/zipper/  301
+
+# Repo subfolder uploaded by mistake -> 301 back to root (dynamic last)
+/oshe-site/*  https://osheaccessories.com/:splat  301
