@@ -1112,4 +1112,18 @@
   <xhtml:link rel="alternate" hreflang="zh-CN" href="https://osheaccessories.com/zh/privacy-policy/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://osheaccessories.com/privacy-policy/"/>
 </url>
+  <url>
+    <loc>https://osheaccessories.com/products/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://osheaccessories.com/products/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://osheaccessories.com/zh/product/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://osheaccessories.com/products/"/>
+    <changefreq>weekly</changefreq><priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://osheaccessories.com/zh/product/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://osheaccessories.com/products/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://osheaccessories.com/zh/product/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://osheaccessories.com/products/"/>
+    <changefreq>weekly</changefreq><priority>0.9</priority>
+  </url>
 </urlset>

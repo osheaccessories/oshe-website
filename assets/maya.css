@@ -86,6 +86,13 @@ h4{font-family:var(--sans);font-weight:600;font-size:12px;letter-spacing:.15em;t
 .cat-name{display:block;text-align:center;font:400 clamp(18px,1.7vw,22px)/1.3 var(--serif);color:#1a1a1a;text-transform:uppercase;letter-spacing:.01em;margin-top:16px;}
 #range .eyebrow{color:#c08b91;}
 #range h2{color:var(--wine);}
+/* Popular SKUs: direct one-click entry from category cards to spec pages */
+.popular-skus{margin-top:36px;padding-top:24px;border-top:1px solid var(--line);}
+.popular-skus .pop-label{display:block;font:600 11px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);}
+.popular-skus .pop-links{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px;}
+.popular-skus a{display:inline-flex;align-items:baseline;gap:7px;padding:8px 13px;border:1px solid var(--line-dark);background:var(--bg);font:400 13px/1.35 var(--sans);color:var(--wine);}
+.popular-skus a:hover{border-color:var(--wine);background:var(--wine);color:#fff;}
+.popular-skus a b{font:600 10px/1 var(--sans);letter-spacing:.05em;opacity:.72;}
 .stat b{font-family:var(--serif);font-weight:400;color:var(--wine);}
 
 /* sections */
@@ -171,6 +178,7 @@ a.fp-num:hover,.fp-wa{color:var(--wine);border-color:var(--wine);}
 .mm-card-title{font:400 18px/1.35 var(--serif);color:var(--wine);min-height:48px;}
 .mm-btn{display:inline-block;margin-top:14px;background:var(--wine);color:#fff;font:600 10px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;padding:11px 18px;border:0;cursor:pointer;}
 .mm-btn:hover{background:var(--wine-dk);}
+.mm-grid .mm-btn{margin-top:14px;display:block;text-align:center;white-space:normal;line-height:1.45;padding:11px 8px;font-size:9.5px;letter-spacing:.04em;}
 
 /* detail */
 .mm-detail{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,5vw,76px);padding:clamp(26px,3.5vw,48px) 0 10px;align-items:start;}

@@ -24,7 +24,7 @@
 <link rel="alternate" hreflang="x-default" href="https://osheaccessories.com/products/flip-lock/">
 <link rel="stylesheet" href="/assets/style.css?v=1796277699-28268">
 <link rel="stylesheet" href="/assets/zh.css?v=1793848433-2630">
-<link rel="stylesheet" href="/assets/maya.css?v=1798696321-17741">
+<link rel="stylesheet" href="/assets/maya.css?v=1798700827-18622">
 <meta name="web3forms-verify" content="622fb2ca-f8a6-48c6-940f-2927be959635">
 <style>
 [hidden]{display:none!important;}
@@ -78,7 +78,7 @@
     <a href="/" class="brand">Oshe<em>.</em><small>Accessories</small></a>
     <nav class="nav-links">
       <a href="/">Home</a>
-      <a href="/#range">Products</a>
+      <a href="/products/">Products</a>
       <a href="/factory/">About</a>
       <a href="/blog/">Journal</a>
       <a href="/contact/">Contact</a>
@@ -90,7 +90,7 @@
     </div>
   </div>
 </header>
-<div class="container"><div class="mm-crumb"><a href="/">Home</a> / <a href="/#range">Products</a> / <a href="/samples/hardware/">Bag Hardware</a> / <span>Flip Locks (Hasp)</span></div></div>
+<div class="container"><div class="mm-crumb"><a href="/">Home</a> / <a href="/products/">Products</a> / <a href="/samples/hardware/">Bag Hardware</a> / <span>Flip Locks (Hasp)</span></div></div>
 <div class="container"><div class="mm-head">
   <div class="mm-info-cat">Bag Hardware</div>
   <h1>Flip Locks (Hasp)</h1>
@@ -191,7 +191,7 @@
       <nav class="mf-col mf-nav">
         <a href="/">Home</a>
         <a href="/factory/">About</a>
-        <a href="/samples/">Products</a>
+        <a href="/products/">Products</a>
         <a href="/factory/">Resources</a>
         <a href="/blog/">Blog</a>
         <a href="/contact/">Contact</a>
@@ -294,8 +294,8 @@ window.__osheInitEvents = function(){
     }
   });
   // 3. 60 个 SKU 详情页浏览（带 SKU 与语言）
-  if (/^\/(?:products|zh\/product)\/[^/]+\/?$/.test(location.pathname) && document.querySelector('.mm-sku')) {
-    var sku = (document.querySelector('.mm-sku').textContent || '').match(/OSH-[A-Z]+-\d+/);
+  if (/^\/(?:products|zh\/product)\/[^/]+\/?$/.test(location.pathname) && (document.querySelector('.mm-sku') || document.querySelector('.mm-head-meta'))) {
+    var sku = ((document.querySelector('.mm-sku') || document.querySelector('.mm-head-meta')).textContent || '').match(/OSH-[A-Z]+-\d+/);
     if (sku) {
       gtag('event', 'view_product', {
         'sku': sku[0],

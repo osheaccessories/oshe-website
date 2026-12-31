@@ -24,7 +24,7 @@
 <link rel="alternate" hreflang="x-default" href="https://osheaccessories.com/blog/316-vs-304-stainless-steel-bag-hardware/">
 <link rel="stylesheet" href="/assets/style.css?v=1796277699-28268">
 <link rel="stylesheet" href="/assets/zh.css?v=1793848433-2630">
-<link rel="stylesheet" href="/assets/maya-zh.css?v=1798696321-18117">
+<link rel="stylesheet" href="/assets/maya-zh.css?v=1798700877-18978">
 <style>
 /* critical: float panels + form feedback (self-contained) */
 [hidden]{display:none!important;}
@@ -81,7 +81,7 @@ a.fp-num:hover{color:#ce2d28;}
   <div class="container nav">
     <a href="/zh/" class="brand">欧奢<em>.</em><small>OSHE</small></a>
     <nav class="nav-links">
-      <a href="/zh/#range">产品</a>
+      <a href="/zh/product/">产品</a>
       <a href="/zh/factory/">工厂</a>
       <a href="/zh/#process">合作流程</a>
       <a href="/zh/factory/">关于我们</a>
@@ -165,7 +165,8 @@ a.fp-num:hover{color:#ce2d28;}
 <p>钼的作用是稳定钝化膜以抵抗氯化物侵蚀，并帮助膜在被突破后快速再钝化。实际上：304 能扛过一次氯化物暴露，316 能扛住同样的暴露年复一年。</p>
 <h2>这在箱包五金上具体体现在哪里</h2>
 <p>箱包五金是最糟糕的几何形状。它体积小、经过大量冷加工、有弹簧和转轴、并且永久性地夹紧在皮革上。有三种失效模式很重要：</p>
-<p><strong>缝隙腐蚀。</strong> 这是最主要的一种，也是为什么抛光良好的 304 零件仍会失效。在弹簧扣的弹簧下面、D 扣底座和铆钉之间的缝隙、缝制皮革片下面、或封闭的旋转接头内部，氧气无法补充，钝化膜无法重建。氯化物在静止的凹坑里浓缩，腐蚀在没人检查的地方开始。316 的钼在这里最值钱。</p>
+<p>高氯环境的项目通常也会把拉链一并升级为 316：我们的<a href="/zh/product/zip-s5-corn-black/">五号银色玉米牙·黑织带（OSH-ZP-003）</a>即为 316 材质，起订量 100 件，织带颜色与 logo 可定制。</p>
+<p><strong>缝隙腐蚀。</strong> 这是最主要的一种，也是为什么抛光良好的 304 零件仍会失效。在<a href="/zh/product/c-snap-hook/">弹簧扣</a>的弹簧下面、<a href="/zh/product/d-ring/">D 扣</a>底座和铆钉之间的缝隙、缝制皮革片下面、或封闭的旋转接头内部，氧气无法补充，钝化膜无法重建。氯化物在静止的凹坑里浓缩，腐蚀在没人检查的地方开始。316 的钼在这里最值钱。</p>
 <p><strong>点蚀。</strong> 膜局部分解成小而深的孔洞，通常直到孔洞穿透或出现锈迹才可见。含氯水——泳池、热水浴缸、某些地区的自来水、清洁剂——是 304 的可靠触发因素。</p>
 <p><strong>电偶和混合金属效应。</strong> 不锈钢五金与锌压铸件、黄铜或铝铆钉组装在一起会产生腐蚀电池。较不贵重的金属先腐蚀，在潮湿环境中可能腐蚀得很快。如果一个包的五金套件混合了合金，某一个部件的钢号并不能保护整个组件。</p>
 <p>再加一个被低估的第四个因素：<strong>皮革本身。</strong> 铬鞣革在鞣制过程中残留氯化物和游离酸，并且能让金属保持数月潮湿。埋在铬鞣带里的五金就坐在氯化物储库里。这是本该正确指定的 304 出现意外生锈的更常见原因之一。</p>
@@ -239,7 +240,7 @@ a.fp-num:hover{color:#ce2d28;}
   </div>
   <div class="post-cta">
     <p>正在采购不锈钢五金，想找人对现有规格做二次把关？我们对来料批次做 PMI，可以根据你的实际市场复核表面处理、钝化和盐雾测试要求。</p>
-    <a class="btn" href="/zh/#contact">获取报价 / 联系我们</a>
+    <a class="btn" href="/zh/#contact">获取报价 →</a>
   </div>
   <a class="post-back" href="/zh/blog/">← 返回行业笔记</a>
 </article>
@@ -304,7 +305,7 @@ a.fp-num:hover{color:#ce2d28;}
       <nav class="mf-col mf-nav">
         <a href="/zh/">首页</a>
         <a href="/zh/factory/">关于我们</a>
-        <a href="/zh/samples/hardware/">产品</a>
+        <a href="/zh/product/">产品</a>
         <a href="/zh/samples/">样品展示</a>
         <a href="/zh/blog/">行业笔记</a>
         <a href="/zh/#contact">联系我们</a>
@@ -397,8 +398,8 @@ window.__osheInitEvents = function(){
     }
   });
   // 3. 60 个 SKU 详情页浏览（带 SKU 与语言）
-  if (/^\/(?:products|zh\/product)\/[^/]+\/?$/.test(location.pathname) && document.querySelector('.mm-sku')) {
-    var sku = (document.querySelector('.mm-sku').textContent || '').match(/OSH-[A-Z]+-\d+/);
+  if (/^\/(?:products|zh\/product)\/[^/]+\/?$/.test(location.pathname) && (document.querySelector('.mm-sku') || document.querySelector('.mm-head-meta'))) {
+    var sku = ((document.querySelector('.mm-sku') || document.querySelector('.mm-head-meta')).textContent || '').match(/OSH-[A-Z]+-\d+/);
     if (sku) {
       gtag('event', 'view_product', {
         'sku': sku[0],

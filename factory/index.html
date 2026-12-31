@@ -24,7 +24,7 @@
 <link rel="alternate" hreflang="x-default" href="https://osheaccessories.com/factory/">
 <link rel="stylesheet" href="/assets/style.css?v=1796277699-28268">
 <link rel="stylesheet" href="/assets/zh.css?v=1793848433-2630">
-<link rel="stylesheet" href="/assets/maya.css?v=1798696321-17741">
+<link rel="stylesheet" href="/assets/maya.css?v=1798700827-18622">
 <style>
 /* critical: float panels + form feedback (self-contained) */
 [hidden]{display:none!important;}
@@ -82,7 +82,7 @@ a.fp-num:hover{color:#ce2d28;}
     <a href="/" class="brand">Oshe<em>.</em><small>Accessories</small></a>
     <nav class="nav-links">
       <a href="/">Home</a>
-      <a href="/#range">Products</a>
+      <a href="/products/">Products</a>
       <a href="/factory/">About</a>
       <a href="/blog/">Journal</a>
       <a href="/contact/">Contact</a>
@@ -331,7 +331,7 @@ a.fp-num:hover{color:#ce2d28;}
       <nav class="mf-col mf-nav">
         <a href="/">Home</a>
         <a href="/factory/">About</a>
-        <a href="/samples/">Products</a>
+        <a href="/products/">Products</a>
         <a href="/factory/">Resources</a>
         <a href="/blog/">Blog</a>
         <a href="/contact/">Contact</a>
@@ -422,8 +422,8 @@ window.__osheInitEvents = function(){
     }
   });
   // 3. 60 个 SKU 详情页浏览（带 SKU 与语言）
-  if (/^\/(?:products|zh\/product)\/[^/]+\/?$/.test(location.pathname) && document.querySelector('.mm-sku')) {
-    var sku = (document.querySelector('.mm-sku').textContent || '').match(/OSH-[A-Z]+-\d+/);
+  if (/^\/(?:products|zh\/product)\/[^/]+\/?$/.test(location.pathname) && (document.querySelector('.mm-sku') || document.querySelector('.mm-head-meta'))) {
+    var sku = ((document.querySelector('.mm-sku') || document.querySelector('.mm-head-meta')).textContent || '').match(/OSH-[A-Z]+-\d+/);
     if (sku) {
       gtag('event', 'view_product', {
         'sku': sku[0],

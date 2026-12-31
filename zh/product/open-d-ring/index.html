@@ -23,7 +23,7 @@
 <link rel="alternate" hreflang="zh-CN" href="https://osheaccessories.com/zh/product/open-d-ring/">
 <link rel="stylesheet" href="/assets/style.css?v=1796277699-28268">
 <link rel="stylesheet" href="/assets/zh.css?v=1793848433-2630">
-<link rel="stylesheet" href="/assets/maya-zh.css?v=1798696321-18117">
+<link rel="stylesheet" href="/assets/maya-zh.css?v=1798700877-18978">
 <meta name="web3forms-verify" content="622fb2ca-f8a6-48c6-940f-2927be959635">
 <style>
 [hidden]{display:none!important;}
@@ -76,7 +76,7 @@
   <div class="container nav">
     <a href="/zh/" class="brand">欧奢<em>.</em><small>OSHE</small></a>
     <nav class="nav-links">
-      <a href="/zh/#range">产品</a>
+      <a href="/zh/product/">产品</a>
       <a href="/zh/factory/">工厂</a>
       <a href="/zh/#process">合作流程</a>
       <a href="/zh/factory/">关于我们</a>
@@ -96,7 +96,7 @@
 </header>
 
 <div class="container">
-  <div class="mm-crumb"><a href="/zh/">首页</a> / <a href="/zh/#range">产品</a> / <a href="/zh/samples/hardware/">箱包五金</a> / <span>开口D扣</span></div>
+  <div class="mm-crumb"><a href="/zh/">首页</a> / <a href="/zh/product/">产品</a> / <a href="/zh/samples/hardware/">箱包五金</a> / <span>开口D扣</span></div>
 </div>
 <div class="container"><div class="mm-head">
   <div class="mm-info-cat">箱包五金</div>
@@ -198,7 +198,7 @@
       <nav class="mf-col mf-nav">
         <a href="/zh/">首页</a>
         <a href="/zh/factory/">关于我们</a>
-        <a href="/zh/samples/hardware/">产品</a>
+        <a href="/zh/product/">产品</a>
         <a href="/zh/samples/">样品展示</a>
         <a href="/zh/blog/">行业笔记</a>
         <a href="/zh/#contact">联系我们</a>
@@ -301,8 +301,8 @@ window.__osheInitEvents = function(){
     }
   });
   // 3. 60 个 SKU 详情页浏览（带 SKU 与语言）
-  if (/^\/(?:products|zh\/product)\/[^/]+\/?$/.test(location.pathname) && document.querySelector('.mm-sku')) {
-    var sku = (document.querySelector('.mm-sku').textContent || '').match(/OSH-[A-Z]+-\d+/);
+  if (/^\/(?:products|zh\/product)\/[^/]+\/?$/.test(location.pathname) && (document.querySelector('.mm-sku') || document.querySelector('.mm-head-meta'))) {
+    var sku = ((document.querySelector('.mm-sku') || document.querySelector('.mm-head-meta')).textContent || '').match(/OSH-[A-Z]+-\d+/);
     if (sku) {
       gtag('event', 'view_product', {
         'sku': sku[0],
